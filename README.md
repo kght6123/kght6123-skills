@@ -1,4 +1,4 @@
-# skill-marketplace
+# kght6123-skills
 
 Claude Code / Copilot CLI / Codex CLI / OpenCode に対応した Agent Skills の配布リポジトリです。
 
@@ -40,16 +40,16 @@ Claude Code / Copilot CLI / Codex CLI / OpenCode に対応した Agent Skills �
 
 ```bash
 # 収録スキルの一覧を確認（インストールはしない）
-npx skills add kght6123/skill-marketplace-template --list
+npx skills add kght6123/kght6123-skills --list
 
 # 対話形式で選んでカレントプロジェクトにインストール
-npx skills add kght6123/skill-marketplace-template
+npx skills add kght6123/kght6123-skills
 
 # スキル名を指定して、ユーザー全体（-g）にインストール
-npx skills add kght6123/skill-marketplace-template --skill wan22-prompt-craft -g
+npx skills add kght6123/kght6123-skills --skill wan22-prompt-craft -g
 
 # 全スキルを検出した全ツールへ一括インストール
-npx skills add kght6123/skill-marketplace-template --all
+npx skills add kght6123/kght6123-skills --all
 ```
 
 **配置先**: 実体は `.agents/skills/<skill>`（`-g` 付きなら `~/.agents/skills/<skill>`）に置かれ、そこから Claude Code 用に `.claude/skills/`（`-g` なら `~/.claude/skills/`）へシンボリックリンクが張られます。`.agents/skills/` は Copilot CLI・Codex CLI・OpenCode が共通で読むディレクトリなので、これ1か所で4ツールに効きます。シンボリックリンクを避けたい場合は `--copy` を付けてください。
@@ -62,7 +62,7 @@ npx skills add kght6123/skill-marketplace-template --all
 | `npx skills update [skill]` | 最新版へ更新 |
 | `npx skills remove <skill>` | アンインストール |
 | `npx skills find <keyword>` | 公開スキルを検索（カタログ: [skills.sh](https://www.skills.sh/)） |
-| `npx skills use kght6123/skill-marketplace-template@wan22-prompt-craft \| claude` | インストールせずその場かぎりで使う |
+| `npx skills use kght6123/kght6123-skills@wan22-prompt-craft \| claude` | インストールせずその場かぎりで使う |
 
 **主なオプション**: `-s, --skill <names...>`（スキル指定、`'*'` で全件）／ `-a, --agent <agents...>`（`claude-code` `codex` `opencode` `github-copilot` など対象ツールを限定）／ `-g, --global`（ユーザー全体）／ `-l, --list`（一覧のみ）／ `--copy`（コピー配置）／ `-y, --yes`（確認プロンプトを省略）。
 
@@ -71,8 +71,8 @@ npx skills add kght6123/skill-marketplace-template --all
 Claude Code で使うなら、プラグインとして入れると `/plugin` 側で更新・有効無効まで管理できます。
 
 ```
-/plugin marketplace add kght6123/skill-marketplace-template
-/plugin install wan22-prompt-craft@skill-marketplace-template
+/plugin marketplace add kght6123/kght6123-skills
+/plugin install wan22-prompt-craft@kght6123-skills
 ```
 
 `/plugin` だけを実行すると管理UIが開き、一覧から選んでインストールすることもできます。
@@ -80,11 +80,11 @@ Claude Code で使うなら、プラグインとして入れると `/plugin` 側
 シェルから非対話で入れる場合:
 
 ```bash
-claude plugin marketplace add kght6123/skill-marketplace-template
-claude plugin install wan22-prompt-craft@skill-marketplace-template
+claude plugin marketplace add kght6123/kght6123-skills
+claude plugin install wan22-prompt-craft@kght6123-skills
 
 # インストール先スコープは --scope user（既定）/ project / local
-claude plugin install wan22-prompt-craft@skill-marketplace-template --scope project
+claude plugin install wan22-prompt-craft@kght6123-skills --scope project
 ```
 
 管理コマンド: `claude plugin list` / `claude plugin update <plugin>` / `claude plugin uninstall <plugin>` / `claude plugin marketplace update`（マーケットプレイス定義の再取得）。
@@ -94,15 +94,15 @@ claude plugin install wan22-prompt-craft@skill-marketplace-template --scope proj
 ```json
 {
   "extraKnownMarketplaces": {
-    "skill-marketplace-template": {
+    "kght6123-skills": {
       "source": {
         "source": "github",
-        "repo": "kght6123/skill-marketplace-template"
+        "repo": "kght6123/kght6123-skills"
       }
     }
   },
   "enabledPlugins": {
-    "wan22-prompt-craft@skill-marketplace-template": true
+    "wan22-prompt-craft@kght6123-skills": true
   }
 }
 ```
@@ -114,8 +114,8 @@ claude plugin install wan22-prompt-craft@skill-marketplace-template --scope proj
 各ツールは所定のディレクトリを自動で走査するので、`SKILL.md` を含むディレクトリごとコピーするだけでも動きます。どのディレクトリがどのツールに効くかは [早見表](#ツール別スキルディレクトリ早見表) を参照してください。
 
 ```bash
-git clone https://github.com/kght6123/skill-marketplace-template.git
-cd skill-marketplace-template
+git clone https://github.com/kght6123/kght6123-skills.git
+cd kght6123-skills
 
 # Copilot CLI・Codex CLI・OpenCode 共通のユーザースキルとして入れる
 mkdir -p ~/.agents/skills
@@ -159,7 +159,7 @@ cp -r plugins/wan22-prompt-craft/skills/wan22-prompt-craft ~/.claude/skills/
 ## リポジトリ構造
 
 ```
-skill-marketplace-template/
+kght6123-skills/
 ├── README.md                          # このファイル
 ├── LICENSE                            # MIT License
 ├── .gitignore

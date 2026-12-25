@@ -47,7 +47,7 @@ description: Security tool  # 短すぎる・具体性がない
 ## ディレクトリ構造
 
 ```
-skill-marketplace/
+kght6123-skills/
 ├── .claude-plugin/
 │   └── marketplace.json              # マーケットプレイス定義
 └── plugins/

@@ -100,8 +100,8 @@ Claude Codeの応答例
 
 ```json
 {
-  "name": "skill-marketplace-template",
-  "description": "Claude Code SKILLマーケットプレイスのテンプレート",
+  "name": "kght6123-skills",
+  "description": "Agent Skills for Claude Code and other AI coding tools",
   "plugins": [
     // ... 既存のスキル ...
     {

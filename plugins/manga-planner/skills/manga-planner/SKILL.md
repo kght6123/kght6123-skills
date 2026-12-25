@@ -114,7 +114,7 @@ python3 -I <このスキルのディレクトリ>/scripts/manga_layout.py moss s
 `moss-draft.json` は moss-image-prompt-craft の「編集用ドラフト」の形式。moss-image-prompt-craft スキルの §4 の手順（`compile_prompt.py` でコンパイル）と §6 の納品フォーマットで仕上げる。そのスキルが入っていなければ、次で入れるよう案内する:
 
 ```bash
-npx skills add kght6123/skill-marketplace-template --skill moss-image-prompt-craft
+npx skills add kght6123/kght6123-skills --skill moss-image-prompt-craft
 ```
 
 2ページは、2ページ分を横長の1枚（2304×1632）として生成する。1枚で生成するので、ページの間でキャラの見た目がずれにくい。生成した画像を中央で左右に切り、**右半分を1ページ目、左半分を2ページ目** にする（どちらも 1152×1632、普通の漫画のページと同じ縦横比）。ネームの赤い点線が切る位置。切るコマンドの例（ffmpeg）:
@@ -149,7 +149,7 @@ python3 -I <このスキルのディレクトリ>/scripts/manga_layout.py h3imag
 そのスキルが入っていなければ、次で入れるよう案内する:
 
 ```bash
-npx skills add kght6123/skill-marketplace-template --skill minimax-h3-image-prompt-craft
+npx skills add kght6123/kght6123-skills --skill minimax-h3-image-prompt-craft
 ```
 
 コマ割り・台詞・演出を直すときは、`moss-draft.json` や `h3-image.md` ではなく **spec.json を直して Step 6 から再実行** する（座標や位置の文はスクリプトが毎回作り直す）。
