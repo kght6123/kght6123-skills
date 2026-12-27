@@ -7,7 +7,7 @@ import argparse, csv, random
 from pathlib import Path
 
 p = argparse.ArgumentParser()
-p.add_argument("--category", default=None, help="shot/angle/pose/direction/layout/effect")
+p.add_argument("--category", default=None, help="shot/angle/pose/hand/direction/layout/effect/scene")
 p.add_argument("--n", type=int, default=4)
 p.add_argument("--exclude", default="", help="除外するタグ（カンマ区切り）")
 a = p.parse_args()

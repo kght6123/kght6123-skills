@@ -63,7 +63,7 @@ JSONを書く前に、各コマで「何が見えるか」と「セリフ」を1
 - `canvas`: `"multi_panel"`
 - `caption`: 全体の体裁（縦4コマ、白い紙、溝）、画風（線・トーン・カラー）、**キャラの固定外見**、読み順、吹き出しの体裁を1段落で
 
-画風を変えるときは `art-style-picker` の `manga` / `monochrome` / `screentones` / `comic` などを英語で caption に足す。
+画風を変えるときは `art-style-picker` の `comic`（漫画）/ `monochrome` / `screentones` / `western comics (style)`（アメコミ）などを英語で caption に足す。
 
 ## 5. チェックリスト
 
