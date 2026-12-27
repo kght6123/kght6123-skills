@@ -1,11 +1,20 @@
 ---
 name: art-style-picker
-description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA）の画風を、Danbooruの画風タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「画風を決めたい」「画風を選びたい」「次のイラストの画風どうしよう」「画風ガチャ」「スタイルを提案して」「画風タグを選んで」「style picker」などと言ったら必ず使う。画風・タッチ・塗り・時代感・ライティング・色調を迷っているとき、プロンプト作成前にテイストを固めたいときにも積極的に使う。
+description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の画風を、Danbooruの画風タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「画風を決めたい」「画風を選びたい」「次のイラストの画風どうしよう」「画風ガチャ」「スタイルを提案して」「画風タグを選んで」「style picker」などと言ったら必ず使う。画風・タッチ・塗り・時代感・ライティング・色調を迷っているとき、プロンプト作成前にテイストを固めたいときにも積極的に使う。
 ---
 
 # 画風ピッカー
 
 画風を考えるのは時間がかかるので、ユーザーは「出された候補から選ぶ／スキップする」だけで済むようにする。考えるのはClaudeの役割、ユーザーは選ぶだけ。
+
+## 先に使うモデルを聞く
+
+どのモデルで描くか分からなければ、最初に1回だけ聞く。まとめの書き方が変わるため。
+
+- **Anima / SDXL系（Illustrious・NoobAI・waiANIMA など）:** タグのまま使う。
+- **MOSS-Image / MiniMax-H3-Image:** 選んだ内容を英語の文章に直す。`moss-image-prompt-craft` や `minimax-h3-image-prompt-craft` スキルがあれば引き継ぐ。
+
+別のピッカーから続けて使うときは、もう聞かない。
 
 ## 流れ
 
@@ -24,18 +33,19 @@ description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA）�
 1. 候補を引く:
    `python <skill-dir>/scripts/pick.py --category <cat> --n 4 --exclude "<これまで提示したタグ>"`
    （スクリプトが使えない環境では `references/styles.tsv` を読み、自分でランダムに4つ選ぶ）
-2. AskUserQuestion で提示する。`multiSelect: true`、各optionは
+2. AskUserQuestion で提示する。`medium`・`genre`・`era` は `multiSelect: false`、`technique` と `lighting` は `multiSelect: true`。各optionは
    - label: 日本語名（例「水彩」）
    - description: `タグ` ＋ 一言解説（例 `watercolor (medium)` — にじみと透明感）
+   選べる数の上限は、画材1・塗り2・ジャンル1・年代1・光2。質問文に「1つまで」「2つまで」と書く。画風のタグは多いほど互いに薄まるので、合計は5〜6個を目安にし、7個になったら1つ減らすか聞く。分類ごとの上限を超えて選ばれたら、どれを残すか聞く（それでも全部入れたいと言われたら入れる）。
    質問文にラウンド番号とカテゴリを入れる。「Other」欄で「スキップ」「別の候補」「ここで終了」と打てることを一言添える。
 3. 回答の扱い:
    - 選択あり → 採用リストに追加して次へ
    - 「スキップ」→ 何も足さず次へ
-   - 「別の候補」「引き直し」→ 同じカテゴリで除外付きで再抽選
+   - 「別の候補」「引き直し」→ 同じカテゴリで除外付きで再抽選。候補が残っていないときは、除外を外して引き直すか、自由入力を頼む。
    - 「終了」「もういい」→ まとめへ
    - 自由入力でタグや雰囲気が書かれたら、それも採用する
 
-選択済みのタグと明らかに衝突する候補（例: monochrome 採用後の vivid colors）は引き直して避ける。矛盾した画風を勧めても選ぶ手間が増えるだけなので。
+選択済みのタグと明らかに衝突する候補（例: monochrome 採用後の colorful）は引き直して避ける。矛盾した画風を勧めても選ぶ手間が増えるだけなので。
 
 AskUserQuestion が無い環境では、番号付きリスト（1〜4＋「s:スキップ」「r:引き直し」「q:終了」）をテキストで出し、返事を待つ。
 
@@ -46,13 +56,17 @@ AskUserQuestion が無い環境では、番号付きリスト（1〜4＋「s:ス
 1. 採用した画風の一覧（日本語名と一言の狙い）
 2. 完成イメージを2〜3文で
 3. コピペ用タグ:
-   - **SDXL系**: カンマ区切りタグ。例 `watercolor (medium), lineless, pastel colors, soft lighting`
-   - **Anima系**: 同じタグを使い、括弧内の `(medium)` 等はそのまま。アンダースコアは使わずスペース区切り
-4. 相性メモ（効きが強すぎそうなタグや、重み調整 `(tag:1.2)` の提案があれば1〜2行）
+   - **SDXL系**: カンマ区切りタグ。例 `watercolor \(medium\), no lineart, pastel colors, backlighting`
+   - **Anima系**: 同じタグを使う。アンダースコアは使わずスペース区切り
+   - タグの中の括弧は、ComfyUI や WebUI では強調の記号として読まれるので、`watercolor \(medium\)` のように `\` を付けて出す（重みを付けるなら `(watercolor \(medium\):1.2)`）
+   - **MOSS-Image / MiniMax-H3-Image**: 英語の文章で書くので `\` も `(medium)` も付けない。例 `a soft watercolor painting`
+4. 相性メモ（効きが強すぎそうなタグや、重み調整の提案があれば1〜2行。SDXL系は `(tag:1.2)` 前後、Anima は `(tag:2)` くらい強くしないと効きにくい）
 
 最後に「構図も決める？（composition-picker）それともこのままキャラ込みのプロンプトにする？」と一言聞く。ひよりあかね用なら hiyori-prompt-craft スキルに画風タグを引き継いで完成プロンプトを作れる。
 
 ## メモ
 
+- 説明に「文章で」や「Danbooruのタグではない」とある候補は、タグとしての学習が見込めない。文章を読めるモデル（Anima・MOSS-Image・MiniMax-H3-Image）では文章に入れ、SDXL系では効かないことがあると一言添える。
+- 説明に「件数が少なく効きは弱め」とある候補は、選ばれたら重みを上げる案を相性メモに書く。
 - タグは Danbooru の一般画風タグのみ。特定アーティスト名は提案しない（ユーザーが自分で指定した場合は使ってよい）。
 - 候補を増やしたいときは `references/styles.tsv` に行を追加するだけでよい（列: category, tag, ja_name, description）。

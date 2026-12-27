@@ -2,24 +2,29 @@ category	tag	ja_name	description
 medium	watercolor (medium)	水彩	にじみと透明感。淡くやさしい、絵本っぽい空気
 medium	oil painting (medium)	油彩	厚塗りの重厚感。絵画的で落ち着いた質感
 medium	acrylic paint (medium)	アクリル	油彩より明快でポップな発色の筆致
-medium	gouache (medium)	ガッシュ	不透明でマットな色面。レトロなイラスト感
+medium	gouache (medium)	ガッシュ	不透明でマットな色面。レトロなイラスト感（件数が少なく効きは弱め）
 medium	colored pencil (medium)	色鉛筆	紙の目が見える柔らかい線と塗り
-medium	pastel (medium)	パステル	粉っぽくふんわりした発色、夢見がちな雰囲気
+medium	pastel (medium)	パステル	粉っぽくふんわりした発色（件数が少なく効きは弱め。淡い色だけなら pastel colors）
 medium	marker (medium)	コピック/マーカー	アナログ漫画家の手描きカラー感
-medium	ink (medium)	インク	墨の強弱が効いたシャープな線画
-medium	crayon (medium)	クレヨン	子どもの落書き風の素朴で温かい質感
 medium	graphite (medium)	鉛筆	モノクロの鉛筆デッサン調
 medium	traditional media	アナログ画材	手描き全般の紙っぽさ・ムラを足す
 medium	pixel art	ドット絵	低解像度のレトロゲーム風
 medium	3d	3DCG	立体的なCGレンダリング調
-medium	papercraft	ペーパークラフト	切り紙を重ねたような立体感
+medium	papercraft (medium)	ペーパークラフト	切り紙を重ねたような立体感（件数が少なく効きは弱め）
+medium	painting (medium)	絵画	絵の具で描いた作品全般。画材を決めないとき
+medium	pen (medium)	ペン画	細くくっきりした線
+medium	mixed media	画材の混ぜ描き	いくつかの画材を重ねた作品感
+medium	ink wash painting	水墨画	墨の濃淡とにじみ
+medium	nihonga	日本画	岩絵具の落ち着いた和の画面
+medium	tarot (medium)	タロットカード風	枠と象徴で飾った1枚
+medium	faux figurine	フィギュア風	台座に立つフィギュアのような見せ方
 technique	flat color	フラット塗り	影を最小限にしたベタ塗り。すっきりポップ
-technique	cel shading	アニメ塗り	影がくっきり分かれたセル画風
-technique	impasto	インパスト	絵の具を盛った凹凸感のある厚塗り
-technique	lineless	線なし	主線を描かず色面だけで形を作る、やわらかい印象
+technique	anime coloring	アニメ塗り	影がくっきり分かれたセル画風
+technique	impasto	インパスト	絵の具を盛った凹凸感のある厚塗り（件数が少なく効きは弱め）
+technique	no lineart	線なし	主線を描かず色面だけで形を作る、やわらかい印象
 technique	thick lineart	太い主線	輪郭が太く、キャッチーでステッカー的
 technique	sketch	スケッチ	描きかけのラフさ、勢いのある線
-technique	monochrome	モノクロ	白黒のみ。漫画原稿やシックな雰囲気に
+technique	monochrome	モノクロ	1色の濃淡だけで描く。白黒にするなら greyscale も一緒に
 technique	greyscale	グレースケール	グレーの階調で描く落ち着いた画面
 technique	limited palette	限定色	少ない色数で統一感のある画面
 technique	spot color	スポットカラー	モノクロに一色だけ差し色
@@ -27,58 +32,79 @@ technique	halftone	網点	印刷物っぽいドット模様。コミック風
 technique	screentones	スクリーントーン	漫画原稿のトーン貼り質感
 technique	chromatic aberration	色収差	縁に色ズレ。エモい・サイバーな演出
 technique	film grain	フィルムグレイン	粒状ノイズで写真・映画っぽさ
-technique	gradient	グラデーション	色の移ろいを強調した画面
 technique	high contrast	ハイコントラスト	明暗差を強くしたドラマチックな画面
-technique	blending	ブレンド塗り	境界をなじませた柔らかい厚塗り寄りの塗り
 technique	unfinished	未完成風	一部が塗りかけ。アート感・抜け感が出る
-genre	anime coloring	アニメ調	TVアニメのスクショ風の塗り
-genre	anime screencap	アニメスクショ	アニメ本編の1カット風の画面
-genre	game cg	ゲームCG	ノベルゲームのイベントCG風の華やかさ
+technique	hatching (texture)	斜線の影	線を重ねて影をつける
+technique	white outline	白フチ	人物を白く縁取る。ステッカー風
+technique	outline	フチどり	人物の外側を縁取り、背景と分ける
+technique	colored lineart	色つき主線	黒以外の主線でやわらかく
+technique	partially colored	一部だけ着色	見せたい所だけ色を塗る
+technique	lineart	線画	塗らずに線で見せる
+technique	glitch	グリッチ	画面が乱れたようなサイバー演出
+technique	dithering	ディザ	点の並びで濃淡を作る。ドット絵に
+genre	anime screenshot	アニメスクショ	アニメ本編の1カット風の画面
+genre	game cg	ゲームCG	ノベルゲームのイベントCG風の華やかさ（いまの正式名は game asset）
 genre	official art	公式絵風	公式イラストっぽい整った仕上がり
 genre	chibi	ちび	デフォルメ頭身。かわいさ全振り
 genre	realistic	リアル寄り	写実寄りの描写
 genre	photorealistic	フォトリアル	写真に近い質感
-genre	semi-realistic	セミリアル	アニメ顔＋リアルな質感の中間
-genre	manga	漫画風	コマ漫画のような描写
-genre	comic	アメコミ	アメリカンコミック風の太線と陰影
+genre	comic	漫画	コマ割りのある漫画
+genre	western comics (style)	アメコミ	アメリカンコミック風の太線と陰影
 genre	toon (style)	トゥーン	カートゥーン風のデフォルメ
-genre	ukiyo-e	浮世絵	木版画の輪郭と平面的な色面
+genre	ukiyo-e	浮世絵	木版画の輪郭と平面的な色面（件数が少なく効きは弱め）
 genre	art nouveau	アール・ヌーヴォー	曲線的な装飾フレームと優雅な構図
-genre	art deco	アール・デコ	幾何学的で華やかな1920年代風
-genre	pop art	ポップアート	原色とドットのコミック的表現
-genre	impressionism	印象派	光の筆触を重ねた絵画風
 genre	surreal	シュール	夢のような非現実的な構成
 genre	cyberpunk	サイバーパンク	ネオンと近未来都市の色調
 genre	steampunk	スチームパンク	真鍮と歯車のヴィクトリア朝SF
-genre	vaporwave	ヴェイパーウェイヴ	パステル紫×ピンク、90年代CGのノスタルジー
-genre	kawaii	ゆめかわ/かわいい	パステル・キラキラで甘い雰囲気
-genre	poster (object)	ポスター風	文字や枠のあるポスターデザイン調
+genre	vaporwave	ヴェイパーウェイヴ	パステル紫×ピンク、90年代CGのノスタルジー（件数が少なく効きは弱め）
+genre	yume kawaii	ゆめかわ	パステル・キラキラで甘い雰囲気
+genre	poster (medium)	ポスター風	絵全体を文字や枠のあるポスターに
 genre	stained glass	ステンドグラス	黒い枠線と透過色のステンドグラス調
 genre	fantasy	ファンタジー	幻想的な世界観の画面
 genre	dark	ダーク	暗く重いトーン
+genre	science fiction	SF	未来の機械や宇宙
+genre	yami kawaii	病みかわ	薬や包帯のモチーフと淡い色
+genre	abstract	抽象	形と色で見せるアート寄り
+genre	concept art	コンセプトアート	設定画のような雰囲気重視の絵
+genre	album cover	アルバムジャケット風	音楽のジャケット。正方形に
+genre	magazine cover	雑誌の表紙風	題字と文字の入る1枚
+genre	fake screenshot	にせスクショ風	ゲームやアプリの画面に見せる
 era	retro artstyle	レトロ	昔のアニメ・イラストの懐かしい画風
 era	1980s (style)	80年代風	セル画・バブル期アニメの画風と色
 era	1990s (style)	90年代風	90年代アニメのシャープな目と色調
 era	2000s (style)	2000年代風	00年代ギャルゲ・アニメの塗りと顔立ち
-era	2010s (style)	2010年代風	10年代の萌えアニメ的な整った絵柄
-era	2020s (style)	2020年代風	近年のSNSイラスト的な高彩度・繊細な塗り
 era	faux traditional media	デジタルでアナログ風	デジタルにアナログの紙質感を重ねる
 era	oekaki	お絵かき掲示板風	ゼロ年代のペイントツールっぽい素朴さ
-era	ps1 graphics	PS1風	初代プレステの粗いポリゴン感
+era	low poly	ローポリ	初代プレステのような粗いポリゴン感
+era	1970s (style)	70年代風	昔のアニメ・劇画の色と線
+era	faux retro artstyle	今の絵でレトロ風	昔の画風を今の絵でまねる
 lighting	backlighting	逆光	輪郭が光る、エモい雰囲気
-lighting	rim lighting	リムライト	縁取り光で立体感を強調
-lighting	dramatic lighting	ドラマチック照明	強い陰影の劇的な光
-lighting	soft lighting	ソフトライティング	柔らかく包む光
+lighting	soft lighting	ソフトライティング	柔らかく包む光（文章で: soft diffused light）
 lighting	sunlight	陽光	自然光の明るさ・爽やかさ
 lighting	dappled sunlight	木漏れ日	葉の影がまだらに落ちる光
 lighting	neon lights	ネオン	夜の街のカラフルな光
-lighting	volumetric lighting	ボリュームライト	光の筋が見える空気感
+lighting	light rays	光の筋	光源から広がる光の線全般
 lighting	bloom	ブルーム	光がにじむ幻想的な発光
 lighting	glowing	発光	キャラや物が光るファンタジー感
 lighting	light particles	光の粒	キラキラ舞う光の粒子
 lighting	sepia	セピア	古写真のような茶色い色調
 lighting	pastel colors	パステルカラー	淡く甘い色合い
-lighting	vivid colors	ビビッドカラー	高彩度で鮮やか
-lighting	muted color	くすみカラー	彩度を落とした落ち着いた大人っぽい色
+lighting	muted colors	くすみカラー	彩度を落とした落ち着いた大人っぽい色
 lighting	colorful	カラフル	多色でにぎやか
-lighting	dark theme	ダークテーマ	暗い背景に浮かぶ画面
+lighting	sidelighting	横からの光	顔の半分に影が落ちる
+lighting	underlighting	下からの光	不穏・劇的
+lighting	spotlight	スポットライト	舞台の一点の光
+lighting	sunbeam	差し込む日ざし	雲や窓から差す太陽の光
+lighting	moonlight	月明かり	青く静かな夜
+lighting	candlelight	ろうそくの光	暗がりに暖かい光
+lighting	dim lighting	薄暗い明かり	落ち着いた暗さ
+lighting	window shadow	窓の影	窓枠の影が人物や壁に落ちる
+lighting	tree shade	木かげ	葉の影と涼しさ
+lighting	caustics	水面のゆらめき	水の光の網目もよう
+lighting	warm colors	暖色	赤・橙・黄でまとめる
+lighting	cool colors	寒色	青・緑・紫でまとめる
+lighting	pale colors	淡い色	白を混ぜたような色
+lighting	blue theme	青でまとめる	画面全体を青に
+lighting	pink theme	ピンクでまとめる	画面全体をピンクに
+lighting	purple theme	紫でまとめる	画面全体を紫に
+lighting	neon palette	ネオンカラー	ピンク・紫・水色の光る色

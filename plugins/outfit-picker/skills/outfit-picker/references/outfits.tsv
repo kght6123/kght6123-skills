@@ -1,7 +1,7 @@
 category	tag	ja_name	description
 theme	casual	カジュアル	普段着のリラックス感
 theme	streetwear	ストリート	オーバーサイズ・都会的
-theme	formal	フォーマル	きちんとした場の装い
+theme	formal clothes	フォーマル	きちんとした場の装い
 theme	business suit	ビジネススーツ	できる大人の女性
 theme	gothic lolita	ゴスロリ	黒とフリルの退廃的な甘さ
 theme	sweet lolita	甘ロリ	パステルとフリルの夢かわ
@@ -11,16 +11,31 @@ theme	nurse	ナース服	清潔感のある白衣装
 theme	miko	巫女服	紅白の和の神聖さ
 theme	kimono	着物	和の上品さ
 theme	yukata	浴衣	夏祭りの涼しげな和装
-theme	china dress	チャイナドレス	スリットと光沢の艶やかさ
+theme	china dress	チャイナドレス	スリットと光沢の艶やかさ（いまの正式名は qipao）
 theme	witch	魔女	とんがり帽子とローブのファンタジー
 theme	armor	鎧	戦う女騎士
 theme	military uniform	軍服	凛々しく格好いい
 theme	sportswear	スポーツウェア	アクティブで健康的
 theme	pajamas	パジャマ	ゆるい部屋着
-theme	techwear	テックウェア	ベルトとナイロンの近未来系
 theme	cyberpunk	サイバーパンク	ネオンと機械パーツ
 theme	fantasy	ファンタジー衣装	冒険者・王女風
 theme	apron	エプロン	家庭的・カフェ店員風
+theme	hakama	袴	巫女・大正・卒業式の凛とした和装
+theme	furisode	振袖	長い袖の華やかな晴れ着
+theme	hanfu	漢服	ゆったり流れる中華の衣
+theme	nun	シスター	静かで神聖な修道服
+theme	waitress	ウェイトレス	カフェやレストランの制服
+theme	police uniform	警察官	きりっとした職業服
+theme	santa costume	サンタ衣装	赤と白のファーでクリスマス
+theme	halloween costume	ハロウィン衣装	仮装の楽しさ
+theme	winter clothes	冬の装い	コートやマフラーの重ね着
+theme	track suit	ジャージ上下	部屋着・運動
+theme	goth fashion	ゴシック	黒を基調にした重厚な装い
+theme	ninja	くノ一	身軽な忍び装束
+theme	pirate costume	海賊	三角帽とロングコート
+theme	cowboy western	ウエスタン	テンガロンハットとブーツ
+theme	tuxedo	タキシード	男装風のかっこよさ
+theme	dirndl	ディアンドル	南ドイツの民族衣装
 top	shirt	シャツ	清潔感の基本
 top	blouse	ブラウス	やわらかく女性らしい
 top	t-shirt	Tシャツ	ラフで親しみやすい
@@ -33,6 +48,17 @@ top	camisole	キャミソール	夏らしい軽さ
 top	cardigan	カーディガン	やさしい羽織り
 top	vest	ベスト	きちんと感
 top	sailor collar	セーラーカラー	マリン風の襟
+top	collared shirt	襟つきシャツ	きちんとした印象
+top	tank top	タンクトップ	夏・運動
+top	ribbed sweater	リブニット	縦の編み目が出る
+top	turtleneck sweater	タートルネックのセーター	冬の大人っぽさ
+top	off-shoulder sweater	肩出しニット	甘めの冬服
+top	sweater vest	ニットベスト	トラッドで知的
+top	frilled shirt	フリルブラウス	甘くクラシック
+top	puffy sleeves	パフスリーブ	ふくらんだ袖
+top	wide sleeves	広がった袖	和装や中華風にも
+top	sleeveless	ノースリーブ	すっきり涼しげ
+top	shoulder cutout	肩あき	肩だけ開いた切り替え
 bottom	skirt	スカート	基本のスカート
 bottom	pleated skirt	プリーツスカート	動きのあるきちんと感
 bottom	long skirt	ロングスカート	上品で落ち着いた
@@ -41,8 +67,16 @@ bottom	pencil skirt	タイトスカート	大人のオフィス感
 bottom	pants	パンツ	すっきり実用的
 bottom	jeans	ジーンズ	カジュアルの定番
 bottom	shorts	ショートパンツ	元気・夏らしい
-bottom	wide-leg pants	ワイドパンツ	ゆったりおしゃれ
+bottom	baggy pants	だぼっとしたパンツ	ゆったりおしゃれ
 bottom	overalls	オーバーオール	ゆるかわ
+bottom	high-waist skirt	ハイウエストスカート	脚が長く見える
+bottom	suspender skirt	つりスカート	レトロかわいい
+bottom	frilled skirt	フリルスカート	甘くふんわり
+bottom	plaid skirt	チェックスカート	秋冬のトラッド
+bottom	layered skirt	重ねスカート	段で動きが出る
+bottom	denim shorts	デニムショーツ	夏の定番
+bottom	leggings	レギンス	動きやすい
+bottom	bubble skirt	バルーンスカート	すそを内側に折った丸い形
 onepiece	dress	ワンピース	一枚で完成する女性らしさ
 onepiece	sundress	サマードレス	夏の爽やかさ
 onepiece	sweater dress	ニットワンピ	ふんわり冬らしい
@@ -51,6 +85,14 @@ onepiece	wedding dress	ウェディングドレス	特別な日の純白
 onepiece	frilled dress	フリルワンピ	甘くガーリー
 onepiece	jumpsuit	ジャンプスーツ	かっこいい一体型
 onepiece	one-piece swimsuit	ワンピース水着	夏・プールの爽やかさ
+onepiece	pinafore dress	ジャンパースカート	シャツに重ねる
+onepiece	sleeveless dress	ノースリーブワンピ	夏の定番
+onepiece	long dress	ロングワンピ	ひざ下まで届く上品さ
+onepiece	collared dress	襟つきワンピ	クラシックで清楚
+onepiece	off-shoulder dress	オフショルワンピ	肩を見せる華やかさ
+onepiece	halter dress	ホルターワンピ	首でつるパーティ向き
+onepiece	turtleneck dress	タートルワンピ	冬の大人っぽさ
+onepiece	fur-trimmed dress	ファーつきワンピ	冬・クリスマスに
 outer	jacket	ジャケット	きちんと羽織る
 outer	leather jacket	レザージャケット	クールで強め
 outer	coat	コート	冬の大人っぽさ
@@ -59,8 +101,18 @@ outer	cape	ケープ	ファンタジー・上品
 outer	cloak	マント	旅人・魔法使い
 outer	open jacket	前開きジャケット	こなれた抜け感
 outer	haori	羽織	和の羽織りもの
-outer	labcoat	白衣	研究者・知的
-outer	oversized jacket	オーバーサイズ上着	ゆるく可愛い
+outer	lab coat	白衣	研究者・知的
+outer	oversized clothes	オーバーサイズ	ゆるく可愛い
+outer	blazer	ブレザー	きれいめの上着
+outer	hooded jacket	フードつき上着	カジュアル
+outer	cropped jacket	短い上着	腰の位置が高く見える
+outer	capelet	ケープレット	肩だけを覆う短いケープ
+outer	shawl	ショール	ドレスや和装に
+outer	fur-trimmed coat	ファーつきコート	冬の華やかさ
+outer	long coat	ロングコート	すその動きがきれい
+outer	down jacket	ダウン	冬の普段着
+outer	raincoat	レインコート	雨の場面に
+outer	jacket on shoulders	肩掛けジャケット	そでを通さず羽織る
 legwear	pantyhose	タイツ/パンスト	大人の脚元
 legwear	black pantyhose	黒タイツ	定番の引き締め
 legwear	thighhighs	ニーハイ	絶対領域
@@ -68,7 +120,15 @@ legwear	kneehighs	ハイソックス	すっきり上品
 legwear	socks	靴下	ラフで日常的
 legwear	fishnets	網タイツ	パンク・小悪魔
 legwear	leg warmers	レッグウォーマー	ゆるかわ・ダンサー風
-legwear	bare legs	素足	夏らしく軽い
+legwear	bare legs	生足	靴下やタイツをはかない脚。夏らしく軽い
+legwear	white pantyhose	白タイツ	清楚・甘め
+legwear	white thighhighs	白ニーハイ	明るくかわいい
+legwear	striped thighhighs	しましまニーハイ	ポップ
+legwear	asymmetrical legwear	左右ちがう靴下	今どきの足元
+legwear	loose socks	ルーズソックス	90年代後半のギャル風
+legwear	frilled socks	フリル靴下	甘め
+legwear	ankle socks	くるぶし靴下	軽い足元
+legwear	tabi	足袋	和装に合わせる
 shoes	sneakers	スニーカー	カジュアル・活発
 shoes	high heels	ハイヒール	大人の色気と脚長効果
 shoes	boots	ブーツ	かっこよさ
@@ -78,8 +138,16 @@ shoes	sandals	サンダル	夏・リゾート
 shoes	mary janes	メリージェーン	クラシックな可愛さ
 shoes	geta	下駄	和装の足元
 shoes	barefoot	裸足	自然体・室内
+shoes	knee boots	ロングブーツ	ひざ下までの長さ
+shoes	ankle boots	ショートブーツ	くるぶし丈で合わせやすい
+shoes	lace-up boots	編み上げブーツ	クラシック・ゴシック
+shoes	high heel boots	ヒールブーツ	すらりと大人っぽい
+shoes	slippers	スリッパ	部屋着に
+shoes	zouri	草履	着物や振袖に
+shoes	platform shoes	厚底	今どき・ロリータ
+shoes	strappy heels	ストラップヒール	ドレスに
 item	hat	帽子	コーデのアクセント
-item	sun hat	麦わら帽子	夏の爽やかさ
+item	sun hat	つば広帽子	日ざしをよける広いつば
 item	beret	ベレー帽	アーティスティック
 item	witch hat	魔女帽子	ファンタジー
 item	headphones	ヘッドホン	サブカル・音楽好き
@@ -91,14 +159,36 @@ item	umbrella	傘	雨の日・情緒
 item	belt	ベルト	ウエストの引き締め
 item	necktie	ネクタイ	きりっと
 item	bow	リボン	甘さを足す
-color	white clothes	白コーデ	清楚・透明感
-color	black clothes	黒コーデ	クール・シック
-color	pink clothes	ピンクコーデ	甘く可愛い
-color	pastel clothes	パステルコーデ	淡く優しい
-color	red clothes	赤コーデ	情熱・目立つ
-color	navy clothes	ネイビーコーデ	知的・落ち着き
-color	beige clothes	ベージュコーデ	ナチュラル大人
-color	monochrome clothes	モノトーン	白黒で洗練
-color	plaid	チェック柄	トラッド
+item	straw hat	麦わら帽子	夏の素朴さ
+item	baseball cap	キャップ	カジュアル
+item	beanie	ニット帽	冬の普段着
+item	santa hat	サンタ帽	クリスマス
+item	hood up	フードをかぶる	パーカーやケープと合わせる
+item	hand fan	扇子・うちわ	浴衣や着物に
+item	parasol	日傘	優雅な夏
+item	shoulder bag	ショルダーバッグ	お出かけ
+item	fingerless gloves	指なし手袋	クール・活動的
+item	elbow gloves	ロンググローブ	ひじまでの手袋。ドレスに
+item	earmuffs	耳当て	冬のかわいさ
+item	bowtie	蝶ネクタイ	きちんと感と遊び心
+item	neck ribbon	首元リボン	首に結ぶ細いリボン
+item	sash	飾り帯	腰に巻くか肩から斜めにかける
+item	corset	コルセット	ゴシック・ファンタジー
+item	veil	ベール	花嫁・神秘
+item	detached sleeves	つけ袖	肩と離れた袖。ファンタジー
+color	plaid clothes	チェック柄	トラッド
 color	striped clothes	ストライプ	爽やか
 color	floral print	花柄	華やか・春らしい
+color	polka dot	水玉	レトロかわいい
+color	vertical-striped clothes	縦じま	すっきり見える
+color	checkered clothes	市松・格子	2色の四角が並ぶ
+color	argyle clothes	アーガイル	ひし形のトラッド
+color	animal print	動物柄	毛皮の模様や動物の絵
+color	star print	星柄	ポップ
+color	gradient clothes	グラデの服	色が移り変わる
+color	frills	フリル	ひらひらの飾り
+color	lace trim	レースの縁	繊細で上品
+color	fur trim	ファーの縁	冬・クリスマスに
+color	gold trim	金の縁	豪華
+color	denim	デニム生地	カジュアルな素材感
+color	leather	革	つやのある強めの素材

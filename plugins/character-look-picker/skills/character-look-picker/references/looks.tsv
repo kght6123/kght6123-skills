@@ -1,14 +1,12 @@
 category	tag	ja_name	description
 age	mature female	大人の女性	落ち着いた大人の雰囲気をはっきり出す
-age	adult	成人	年齢感を成人に固定する基本タグ
+age	adult	成人	大人だと言葉で伝える（Danbooruのタグではない）
 age	office lady	OL風	社会人らしい大人っぽさ
-age	young woman	若い女性	20代前半くらいの爽やかさ
-age	milf	大人の色気	30代以上の包容力ある雰囲気
 hair	pink hair	ピンク髪	甘くキャッチー
 hair	black hair	黒髪	清楚・知的
 hair	blonde hair	金髪	華やか・明るい
 hair	brown hair	茶髪	親しみやすい自然さ
-hair	silver hair	銀髪	神秘的・クール
+hair	grey hair	銀髪・グレー	神秘的・クール
 hair	white hair	白髪	儚さ・透明感
 hair	red hair	赤髪	情熱的・元気
 hair	blue hair	青髪	クール・ファンタジー
@@ -17,6 +15,11 @@ hair	green hair	緑髪	ナチュラル・個性派
 hair	gradient hair	グラデ髪	毛先で色が変わるおしゃれ感
 hair	streaked hair	メッシュ	一部だけ色を差す
 hair	two-tone hair	ツートン	左右や内外で色分け
+hair	orange hair	オレンジ髪	明るく活発
+hair	aqua hair	水色髪	さわやかで透明感がある
+hair	colored inner hair	インナーカラー	内側だけ別の色に染める
+hair	split-color hair	左右で色ちがい	頭の真ん中で2色に分かれる
+hair	colored tips	毛先カラー	毛先だけくっきり別の色
 hairstyle	long hair	ロング	女性らしさの王道
 hairstyle	very long hair	超ロング	ファンタジー感・存在感
 hairstyle	short hair	ショート	快活・ボーイッシュ
@@ -33,20 +36,49 @@ hairstyle	hair over one eye	片目隠れ	ミステリアス
 hairstyle	ahoge	アホ毛	ゆるさ・キャラ感
 hairstyle	blunt bangs	ぱっつん前髪	はっきりした印象
 hairstyle	swept bangs	流し前髪	大人っぽい抜け感
+hairstyle	double bun	お団子2つ	左右のお団子。中華風にも合う
+hairstyle	low twintails	低めツインテール	落ち着いた2つ結び
+hairstyle	twin braids	おさげ	左右の三つ編み。素朴で文学的
+hairstyle	side braid	片側三つ編み	肩に流す大人っぽいまとめ髪
+hairstyle	crown braid	編み込みカチューシャ	頭にぐるりと巻く三つ編み。ドレスや和装に
+hairstyle	half updo	ハーフアップ	こめかみの髪だけ後ろで留める。上品
+hairstyle	high ponytail	高めポニーテール	高い位置で結ぶ。はつらつ
+hairstyle	low ponytail	低めポニーテール	低い位置で結ぶ。大人っぽい
+hairstyle	straight hair	ストレート	まっすぐでつややか
+hairstyle	curly hair	くるくる髪	巻きの強い華やかな髪
+hairstyle	messy hair	無造作ヘア	寝起きのような抜け感
+hairstyle	hair over shoulder	片側に流した髪	髪を肩の前に流す
+hairstyle	parted bangs	分け前髪	真ん中か横で分けておでこを見せる
+hairstyle	asymmetrical bangs	左右ちがう前髪	長さがそろわない個性派
+hairstyle	sidelocks	横髪	耳の前に垂らす髪。顔まわりの決め手
+hairstyle	very short hair	ベリーショート	うなじが見える短さ。中性的
+hairstyle	wolf cut	ウルフカット	レイヤーの入った今どきの髪型
+hairstyle	drill hair	縦ロール	お嬢様らしい巻き髪
 eyes	heart-shaped pupils	ハート目	甘さ全開の記号的表現
 eyes	red eyes	赤目	強い印象
 eyes	blue eyes	青目	爽やか・透明感
 eyes	green eyes	緑目	知的・ナチュラル
 eyes	purple eyes	紫目	妖艶・神秘
-eyes	golden eyes	金目	特別感
+eyes	yellow eyes	金目	特別感
 eyes	pink eyes	ピンク目	甘い
 eyes	heterochromia	オッドアイ	左右で色違い
 eyes	tsurime	つり目	勝ち気・クール
 eyes	tareme	たれ目	おっとり・やさしい
-eyes	half-closed eyes	ジト目	気だるげ・色っぽい
+eyes	half-closed eyes	半目	眠たげ・気だるげ・色っぽい
 eyes	long eyelashes	長いまつ毛	華やかな目元
+eyes	brown eyes	茶目	いちばん自然な瞳
+eyes	black eyes	黒目	落ち着いた自然な瞳
+eyes	grey eyes	灰色の目	クールで静か
+eyes	orange eyes	オレンジ目	明るく温かい
+eyes	aqua eyes	水色の目	澄んだ透明感
+eyes	jitome	ジト目	半目であきれた・退屈そうな目つき
+eyes	star-shaped pupils	星形の瞳	アイドルらしいきらめき
+eyes	slit pupils	縦長の瞳	猫や竜のような人外感
+eyes	multicolored eyes	多色の瞳	1つの瞳に2色以上入る
+eyes	colored eyelashes	色つきまつげ	髪に合わせた繊細な目元
+eyes	thick eyebrows	太眉	意志の強さ・素朴さ
 face	smile	微笑み	やわらかい好印象
-face	grin	にっこり	元気・いたずらっぽい
+face	grin	ニカッと笑う	歯を見せた笑い。元気・いたずらっぽい
 face	smug	ドヤ顔	自信・小悪魔
 face	blush	赤面	照れ・甘さ
 face	light smile	うっすら笑み	大人の余裕
@@ -56,7 +88,18 @@ face	mole under eye	泣きぼくろ	大人っぽい色気
 face	freckles	そばかす	素朴・親しみ
 face	makeup	メイク	大人の女性らしさ
 face	lipstick	口紅	華やか・色っぽい
-body	slender	スレンダー	すらりとした細身
+face	open mouth	開いた口	話しかける・はしゃぐ
+face	closed mouth	閉じた口	静かで落ち着いた表情
+face	one eye closed	ウインク	茶目っ気・アイドルらしさ
+face	tongue out	舌ペロ	いたずらっぽい
+face	pout	ふくれっ面	すねた表情
+face	surprised	驚き	目を見開いた一瞬
+face	embarrassed	恥ずかしがる	照れて困った表情
+face	laughing	大笑い	声が聞こえそうな笑い
+face	serious	真剣	凛とした表情
+face	tears	涙	物語のある表情
+face	fang	八重歯	元気・小悪魔
+face	nose blush	鼻まで赤い	寒さ・照れ・ほろ酔い
 body	curvy	グラマー	メリハリのある体型
 body	tall female	高身長	モデル体型・かっこよさ
 body	medium breasts	バスト普通	バランスのよい体型
@@ -67,11 +110,18 @@ body	thick thighs	むっちり太もも	肉感的な健康美
 body	toned	引き締まった体	アスリート的な健康美
 body	narrow waist	くびれ	ウエストの細さを強調
 body	long legs	脚長	スタイルのよさ
+body	collarbone	鎖骨	首元の線を見せる
+body	abs	腹筋	割れたおなか
+body	plump	ぽっちゃり	やわらかくふくよかな体型
+body	muscular female	筋肉質	たくましい体つき
 skin	pale skin	色白	透明感・儚さ
-skin	fair skin	明るい肌	自然な明るさ
 skin	tan	日焼け	健康的・夏らしさ
 skin	dark skin	褐色肌	エキゾチック・快活
 skin	shiny skin	ツヤ肌	みずみずしさ
+skin	very dark skin	濃い褐色肌	dark skin より深い色
+skin	colored skin	人外の肌色	人にはない色の肌。異種族向け
+skin	blue skin	青い肌	魔族や異星人の雰囲気
+skin	body freckles	体のそばかす	肩や腕にも散るそばかす
 accent	glasses	メガネ	知的・ギャップ
 accent	earrings	イヤリング	大人のおしゃれ
 accent	choker	チョーカー	首元のアクセント
@@ -81,4 +131,23 @@ accent	nail polish	ネイル	指先のおしゃれ
 accent	animal ears	ケモ耳	ファンタジー・あざとさ
 accent	horns	角	小悪魔・ファンタジー
 accent	pointy ears	エルフ耳	神秘的
-accent	beauty mark	ほくろ	色気のポイント
+accent	mole under mouth	口元のほくろ	色気のポイント
+accent	necklace	ネックレス	首元の定番
+accent	hairband	カチューシャ	清楚・お嬢様
+accent	hairclip	ヘアピン	前髪まわりの小さな差し色
+accent	hair flower	髪の花飾り	季節感と華やかさ
+accent	hair stick	かんざし	まとめ髪や和装に
+accent	round eyewear	丸メガネ	レトロで知的
+accent	sunglasses	サングラス	夏・クール
+accent	hoop earrings	フープピアス	大ぶりで大人っぽい
+accent	wedding ring	結婚指輪	物語を感じる小物
+accent	tattoo	タトゥー	クールで強め
+accent	eyepatch	眼帯	影のあるキャラづけ
+accent	tiara	ティアラ	お姫様らしさ
+accent	halo	天使の輪	神秘的・近未来
+accent	cat ears	猫耳	気まぐれでかわいい
+accent	fox ears	狐耳	和風・妖しさ
+accent	rabbit ears	うさ耳	甘くかわいい
+accent	demon horns	悪魔の角	小悪魔・魔族
+accent	wings	翼	天使・悪魔・妖精
+accent	tail	しっぽ	獣耳や角と合わせる
