@@ -7,6 +7,9 @@ import argparse, csv, random
 from pathlib import Path
 
 p = argparse.ArgumentParser()
+# add_argument は、このスクリプトが受け取るオプションを1つ登録するメソッド。
+# default=None は、指定しなかったときの値。None は「値が無い」を表し、ここでは全分類から引く意味になる。
+# help= は、pick.py --help で出る説明文。引き方には影響しない。
 p.add_argument("--category", default=None, help="shot/angle/pose/hand/direction/layout/effect/scene")
 p.add_argument("--n", type=int, default=4)
 p.add_argument("--exclude", default="", help="除外するタグ（カンマ区切り）")
