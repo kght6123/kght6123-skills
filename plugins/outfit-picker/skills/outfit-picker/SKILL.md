@@ -1,6 +1,6 @@
 ---
 name: outfit-picker
-description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA）で描く女性キャラの服装を、Danbooruの衣装タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「服装を決めたい」「衣装を選びたい」「コーデを考えて」「服装ガチャ」「衣装ガチャ」「今回の服どうしよう」「outfit picker」などと言ったら必ず使う。テーマ衣装・トップス・ボトムス・靴・小物・色柄で迷っているときにも積極的に使う。外見は character-look-picker、画風は art-style-picker、構図は composition-picker の担当。
+description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの服装を、Danbooruの衣装タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「服装を決めたい」「衣装を選びたい」「コーデを考えて」「服装ガチャ」「衣装ガチャ」「今回の服どうしよう」「outfit picker」などと言ったら必ず使う。テーマ衣装・トップス・ボトムス・靴・小物・色柄で迷っているときにも積極的に使う。外見は character-look-picker、画風は art-style-picker、構図は composition-picker の担当。
 ---
 
 # 服装ピッカー
@@ -28,8 +28,8 @@ description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA）�
 5. `legwear` 脚元
 6. `shoes` 靴
 7. `item` 小物
-8. `color` 柄・素材・飾り
-9. 色 — 候補の表は使わない。選んだ服に合う配色を4つ考えて出す（例「白×ベージュ」「黒×赤」）。「おまかせ」「スキップ」も受ける
+8. `color` 柄・素材・飾り（表の分類名は `color` だが、中身は柄・素材・飾り。服の配色は 9 で決める）
+9. 配色 — 候補の表は使わない。選んだ服に合う配色を4つ考えて出す（例「白×ベージュ」「黒×赤」）。「おまかせ」「スキップ」も受ける
 
 各ラウンドで:
 
@@ -44,11 +44,13 @@ description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA）�
 
 テーマと合わない候補は引き直す（例: `kimono` に `sneakers`、`yukata` に `thighhighs`、`armor` に `sandals`）。和装なら `tabi` や `geta`、`zouri`、ドレスなら `high heels` のように合うものを優先して混ぜる。
 
+AskUserQuestion が無い環境では、番号付きリスト（1〜4＋「s:スキップ」「r:引き直し」「q:終了」）をテキストで出し、返事を待つ。
+
 ## まとめ
 
 1. 採用アイテムの一覧（日本語名と一言）
 2. どんなコーデかを2〜3文で（シーン・雰囲気）
-3. コピペ用タグ。順番は `テーマ, トップス, ボトムス/ワンピース, アウター, 脚元, 靴, 小物, 柄・素材・飾り`。色は `white shirt, black pleated skirt` のように服のタグの前に付ける（「白い服」だけのタグは無く、付けたほうが色が別の服に移りにくい）。
+3. コピペ用タグ。順番は `テーマ, トップス, ボトムス/ワンピース, アウター, 脚元, 靴, 小物, 柄・素材・飾り`。色は `white shirt, black pleated skirt` のように服のタグの前に付ける（「白い服」だけのタグは無く、付けたほうが色が別の服に移りにくい）。`black pantyhose` や `white thighhighs` のように色が入っているタグには、色を重ねない。
    例 `casual, white off-shoulder shirt, beige long skirt, white cardigan, brown sandals, sun hat, floral print`
 4. 相性メモ（色移り対策や重み付け案があれば1〜2行。SDXL系は `(tag:1.2)` 前後、Anima は `(tag:2)` くらい強くしないと効きにくい）
 

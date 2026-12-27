@@ -1,6 +1,6 @@
 ---
 name: art-style-picker
-description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA）の画風を、Danbooruの画風タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「画風を決めたい」「画風を選びたい」「次のイラストの画風どうしよう」「画風ガチャ」「スタイルを提案して」「画風タグを選んで」「style picker」などと言ったら必ず使う。画風・タッチ・塗り・時代感・ライティング・色調を迷っているとき、プロンプト作成前にテイストを固めたいときにも積極的に使う。
+description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の画風を、Danbooruの画風タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「画風を決めたい」「画風を選びたい」「次のイラストの画風どうしよう」「画風ガチャ」「スタイルを提案して」「画風タグを選んで」「style picker」などと言ったら必ず使う。画風・タッチ・塗り・時代感・ライティング・色調を迷っているとき、プロンプト作成前にテイストを固めたいときにも積極的に使う。
 ---
 
 # 画風ピッカー
@@ -59,6 +59,7 @@ AskUserQuestion が無い環境では、番号付きリスト（1〜4＋「s:ス
    - **SDXL系**: カンマ区切りタグ。例 `watercolor \(medium\), no lineart, pastel colors, backlighting`
    - **Anima系**: 同じタグを使う。アンダースコアは使わずスペース区切り
    - タグの中の括弧は、ComfyUI や WebUI では強調の記号として読まれるので、`watercolor \(medium\)` のように `\` を付けて出す（重みを付けるなら `(watercolor \(medium\):1.2)`）
+   - **MOSS-Image / MiniMax-H3-Image**: 英語の文章で書くので `\` も `(medium)` も付けない。例 `a soft watercolor painting`
 4. 相性メモ（効きが強すぎそうなタグや、重み調整の提案があれば1〜2行。SDXL系は `(tag:1.2)` 前後、Anima は `(tag:2)` くらい強くしないと効きにくい）
 
 最後に「構図も決める？（composition-picker）それともこのままキャラ込みのプロンプトにする？」と一言聞く。ひよりあかね用なら hiyori-prompt-craft スキルに画風タグを引き継いで完成プロンプトを作れる。
