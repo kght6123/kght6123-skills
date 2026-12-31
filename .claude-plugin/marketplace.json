@@ -108,6 +108,12 @@
       "source": "./plugins/pr-ui-review",
       "category": "development",
       "description": "PRのStorybookの見た目の差分を、GitHubのPull request artifactsに載せ、Chromaticのように画面ごとにチェックを付けて承認できるようにするスキル。撮影・比較・チェックリストのスクリプトとワークフローのひな形つき"
+    },
+    {
+      "name": "illust-prompt-reference",
+      "source": "./plugins/illust-prompt-reference",
+      "category": "creative",
+      "description": "イラスト・プロンプト リファレンス図鑑（アングル・ポーズ・たくし上げポーズ・表情・スカート・魅力アップポーズの全117項目）を検索・一覧・ランダム提案し、自然言語モデルやSDXL/Anima向けプロンプトに変換するスキル"
     }
   ]
 }

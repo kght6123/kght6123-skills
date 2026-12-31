@@ -1,0 +1,9 @@
+{
+  "name": "illust-prompt-reference",
+  "description": "イラスト・プロンプト リファレンス図鑑（アングル・ポーズ・たくし上げポーズ・表情・スカート・魅力アップポーズの全117項目）から検索・一覧・ランダム提案し、自然言語モデルやSDXL/Anima向けプロンプトに変換するスキル",
+  "version": "1.0.0",
+  "author": {
+    "name": "kght6123",
+    "url": "https://github.com/kght6123"
+  }
+}

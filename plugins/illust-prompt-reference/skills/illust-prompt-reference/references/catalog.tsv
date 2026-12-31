@@ -1,0 +1,118 @@
+category	category_ja	sub	ja_name	en_prompt	description
+angle	アングル		正面	front view	
+angle	アングル		真横	side view	
+angle	アングル		斜め後ろ	rear three-quarter view	
+angle	アングル		ハイアングル	high angle	
+angle	アングル		肩越し	over-the-shoulder shot	
+angle	アングル		ダッチアングル	dutch angle	
+angle	アングル		一人称視点	POV	
+angle	アングル		斜め前	front three-quarter view	
+angle	アングル		後ろ姿	back view	
+angle	アングル		真俯瞰	overhead shot	
+angle	アングル		ローアングル	low angle	
+angle	アングル		地面スレスレ	ground-level shot	
+pose	ポーズ		ターン	twirling	
+pose	ポーズ		頬杖	resting cheek on hand	
+pose	ポーズ		横座り	side sitting	
+pose	ポーズ		コントラポスト	contrapposto	
+pose	ポーズ		カーテシー	curtsy	
+pose	ポーズ		見返り	looking back	
+pose	ポーズ		体育座り	hugging own legs	
+pose	ポーズ		片足上げ	one leg raised behind	
+pose	ポーズ		髪をかき上げる	brushing hair back	
+pose	ポーズ		前かがみ	leaning forward	
+pose	ポーズ		伸び	arms up	
+pose	ポーズ		仰向け	lying on back	
+pose	ポーズ		正座	sitting on heels	
+pose	ポーズ		あぐら	sitting cross-legged	
+pose	ポーズ		片膝に肘を置く	elbow on raised knee	
+pose	ポーズ		うつ伏せ	lying face down	
+pose	ポーズ		うつ伏せで頬杖	chin in hands, feet up	
+pose	ポーズ		背伸び	overhead stretch	
+pose	ポーズ		体側伸ばし	side stretch	
+pose	ポーズ		胸を開く	chest opener	
+pose	ポーズ		肩伸ばし	cross-body stretch	
+pose	ポーズ		ランジ	lunge stretch	
+pose	ポーズ		正座で伸び	kneeling stretch	
+pose	ポーズ		あぐらで伸び	wake-up stretch	
+pose	ポーズ		座ってひねる	seated twist	
+pose	ポーズ		両膝を立てて座る	sitting with knees up	
+pose	ポーズ		横座りで側屈	seated side bend	
+pose	ポーズ		頭上で手首を交差	wrists crossed overhead	
+pose	ポーズ		あぐらで横伸び	cross-legged side bend	
+pose	ポーズ		片膝を立てて反る	leaning back, one knee up	
+pose	ポーズ		膝を重ねて座る	crossed knees	
+pose	ポーズ		片膝に手を置く	hand on raised knee	
+pose	ポーズ		片脚を伸ばす	one leg extended	
+pose	ポーズ		座って背を反らす	seated backbend	
+pose	ポーズ		手を差し伸べる	reaching out	
+hem-lift	たくし上げポーズ		横向きのS字	S-curve in profile	横を向いて胸を開き、片手でシャツの裾を前に引く。
+hem-lift	たくし上げポーズ		片側だけ高く	asymmetrical lift	背中を向けて裾の両端を持ち、片方だけ腰の高さまで上げる。
+hem-lift	たくし上げポーズ		横座り	seated side lift	片手を後ろについて体を支え、反対の手で裾をふわりと上げる。
+hem-lift	たくし上げポーズ		あごに手を添えて	hand to chin	指先をあごに添えながら、反対の手で裾を肩のほうへ引く。
+hem-lift	たくし上げポーズ		斜めに引き上げ	diagonal skirt lift	裾を片側の腰に向かって引き、斜めに流れるひだをつくる。
+hem-lift	たくし上げポーズ		正座で裾を水平に	kneeling hem lift	正座して両ひじを軽く開き、左右の裾を同じ高さにそろえる。
+hem-lift	たくし上げポーズ		片腕を伸ばして	one-arm stretch	片腕を頭の上に伸ばし、反対の手で脇の裾を引き上げる。
+hem-lift	たくし上げポーズ		背中で裾を寄せる	gathered back hem	両手を腰の後ろに回し、シャツの裾を中央に寄せる。
+hem-lift	たくし上げポーズ		片膝立て	one knee up	立てた膝に片腕を預け、空いた手で裾を横に引く。
+hem-lift	たくし上げポーズ		腕をクロス	crossed arms	両腕をおなかの前で交差させ、左右の手で反対側の裾を引く。
+hem-lift	たくし上げポーズ		扇形に広げて	fan-shaped lift	両手で裾を左右に広げ、中央のひだはゆるく垂らす。
+hem-lift	たくし上げポーズ		リボンに手を添えて	ribbon touch	片手で髪のリボンに触れ、反対の手で前裾を引き上げる。
+expression	表情		ほほえみ	gentle smile	
+expression	表情		歯を見せた笑顔	toothy grin	
+expression	表情		大笑い	hearty laugh	
+expression	表情		照れ笑い	shy smile	
+expression	表情		ウインク	wink	
+expression	表情		うれし泣き	tears of joy	
+expression	表情		ぷく顔	puffed cheeks	
+expression	表情		すね顔	sulky pout	
+expression	表情		にらみ顔	angry glare	
+expression	表情		怒りの叫び	furious shout	
+expression	表情		悔しそうな顔	frustrated grimace	
+expression	表情		ジト目	unimpressed stare	
+expression	表情		しょんぼり	downcast look	
+expression	表情		泣きべそ	teary pout	
+expression	表情		静かな涙	silent tears	
+expression	表情		大泣き	sobbing	
+expression	表情		困り笑い	uneasy smile	
+expression	表情		おびえ顔	frightened look	
+expression	表情		びっくり	surprised look	
+expression	表情		きょとん	puzzled look	
+expression	表情		目がキラキラ	starry eyes	
+expression	表情		ドヤ顔	smug smile	
+expression	表情		あくび	yawn	
+expression	表情		てへぺろ	playful tongue-out smile	
+skirt	スカート	定番のシルエット	プリーツスカート	pleated skirt	規則正しい折り目が裾まで続く
+skirt	スカート	定番のシルエット	フレアスカート	flared skirt	裾に向かって波打つように広がる
+skirt	スカート	定番のシルエット	ペンシルスカート	pencil skirt	腰から裾へ細く絞ったシルエット
+skirt	スカート	定番のシルエット	ミニスカート	miniskirt	裾がひざより上にくる短い丈
+skirt	スカート	定番のシルエット	Aラインスカート	A-line skirt	腰から裾まで直線的に広がる
+skirt	スカート	定番のシルエット	ギャザースカート	gathered skirt	ウエストに布を寄せて細いひだを作る
+skirt	スカート	裾のデザイン	ラップスカート	wrap skirt	一枚の布を巻くように前で重ねる
+skirt	スカート	裾のデザイン	アシンメトリースカート	asymmetrical skirt	斜めの裾で左右の丈に差をつける
+skirt	スカート	裾のデザイン	マーメイドスカート	mermaid skirt	ひざのあたりから裾が大きく広がる
+skirt	スカート	裾のデザイン	片側ロングヘムスカート	side-draped skirt	片側だけに長い布を垂らす
+skirt	スカート	裾のデザイン	フィッシュテールスカート	high-low skirt	前を短く、後ろを長くした裾
+skirt	スカート	裾のデザイン	ハンカチーフスカート	handkerchief hem skirt	布の角が何か所も下に垂れる
+skirt	スカート	素材と装飾	ラッフルスカート	ruffled skirt	波打つフリルを何段も重ねる
+skirt	スカート	素材と装飾	レイヤードスカート	layered skirt	長さの違う布を重ねて下の生地を見せる
+skirt	スカート	素材と装飾	バルーンスカート	bubble skirt	裾を内側に折り込んで丸く膨らませる
+skirt	スカート	素材と装飾	リボンスカート	bow-detail skirt	大きなリボンが腰まわりの主役
+skirt	スカート	素材と装飾	チュールスカート	tulle skirt	細かな網目の生地が透けて重なる
+skirt	スカート	素材と装飾	コルセットスカート	corset skirt	幅広のウエストを編み上げで飾る
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	ゆるSラインで立つ		腰にやさしく重心をのせて、自然なSラインを作ると、女性らしくやわらかな印象に。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	振り返り微笑み		少し歩いた後に肩越しで振り返ってやさしく微笑む。ドキッとする色っぽさが生まれる定番。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	頬に手を添える		手のひらや指先をそっと頬に添えて。やさしく上品な甘さで、女性らしい可愛さが引き立つ。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	髪をなでる		髪を耳にかけたり、毛先をそっとつまんだりする仕草で、しなやかな女性らしさを演出。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	唇に指を添える		口元にそっと指を添えて、少しだけ考えるような表情に。上品で色っぽい印象。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	上半身をやや前に		少し上半身を前に傾けて、興味を示すように見つめると、親しみやすく女性らしいやわらかさが出る。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	腰に手を当てる(片手)		片手を腰に添えて軽く体をひねると、くびれがきれいに見え、大人っぽく女性らしい印象に。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	両手を後ろで組む		両手を背中で軽く組み、胸を開いてすっと立つ。無防備でやわらかく、可憐な印象に。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	横向きに座る		椅子に横向きで腰かけ、膝をそろえて斜めに。上品で大人可愛い雰囲気に。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	脚をクロスして座る		椅子に座り、脚をきれいにクロス。落ち着いた大人の女性らしさと上品な色気が出る。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	両膝をそろえて斜めに座る		膝をそろえて斜めに流し、手を膝の上でやさしく重ねる。しとやかでフェミニンな印象に。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	首すじに手を添える		首すじの横にそっと手を添えて、少し首を傾ける。やわらかく女性らしい色気が感じられる仕草。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	つま先をそろえて立つ		両足のつま先を軽くそろえて立つ。すらっと細見えし、可憐で女性らしいシルエットに。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	伸びのストレッチ		両手を上に伸ばし、軽く体を伸ばす。リラックスした無邪気さと、しなやかな女性らしさが同時に伝わる。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	あごの上で手を重ねる		あごの下で両手をやさしく重ねて、少しうつむき気味に。上目づかいがかわいらしく、守りたくなる印象に。
+charm-pose	魅力アップポーズ	男に受けるポーズ 16選	本を抱えて見上げる		本やノートを胸に軽く抱えて、少し見上げる。知的で清楚、それでいてほんのり甘い可愛さがある。

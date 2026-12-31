@@ -104,3 +104,14 @@ jobs:
           S=plugins/moss-image-prompt-craft/skills/moss-image-prompt-craft
           # $S は変数 S の中身に置き換わる。テンプレートをモデル用JSONに変換し、失敗するとジョブが落ちる。
           python3 -I $S/scripts/compile_prompt.py $S/templates/four-koma-draft.json --output /tmp/four-koma.txt
+
+  illust-prompt-reference:
+    name: illust-prompt-reference
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: スクリプトと図鑑データのテスト
+        run: python3 -I plugins/illust-prompt-reference/skills/illust-prompt-reference/scripts/test_lookup.py
