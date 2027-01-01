@@ -42,19 +42,44 @@ Wan2.2の動画/画像生成プロンプトを作成・修正するためのス�
 
 | カメラワーク | プロンプト表現 | 説明 |
 |---|---|---|
-| パン（左右） | `Camera pans left/right` | 水平方向の移動 |
-| チルト（上下） | `Camera tilts up/down` | 垂直方向の移動 |
+| パン（左右） | `Camera pans left/right` | 水平方向の首振り |
+| チルト（上下） | `Camera tilts up/down` | 垂直方向の首振り |
 | ドリー（前後） | `Camera dollies in/out` | 被写体に近づく/離れる |
+| トラック（横移動） | `Truck shot moving left/right` | カメラごと水平に平行移動 |
+| ペデスタル（昇降） | `Pedestal shot rising/lowering` | カメラ全体が垂直に上下移動 |
 | オービタル | `Slow 360° orbital shot` | 被写体を中心に回転 |
-| クレーン | `Crane shot rising above...` | 上空へ上昇/下降 |
-| トラッキング | `Steadily tracking forward` | 被写体を追跡移動 |
-| ウィップパン | `Aggressive whip-pan` | 高速パン（モーションブラー） |
-| 手持ち | `Handheld tremor` | 揺れによるリアリティ |
+| クレーン | `Crane shot rising above...` | 上空へ大きく上昇/下降 |
+| ロール（回転） | `Camera rolls clockwise/counterclockwise` | レンズ軸まわりに画面を回転 |
+| トラッキング | `Steadily tracking forward` | 動く被写体を追跡移動 |
+| ウィップパン | `Aggressive whip-pan` | 高速水平パン（モーションブラー） |
+| ウィップティルト | `Fast whip-tilt up/down` | 高速垂直チルトで場面・視線を一気に切替 |
+| ドリーズーム | `Dolly zoom (vertigo effect)` | 前進しながらズームアウト等で遠近感を歪め緊張・衝撃を演出 |
+| 手持ち | `Handheld tremor` | 揺れによる臨場感・リアリティ |
+| ステディカム | `Smooth steadicam shot following...` | 人の目線に近い滑らかな追従移動 |
 | 滑らか移動 | `Smooth glide` | 安定した滑らかな移動 |
+| ドローン | `Sweeping aerial drone shot` | 上空からダイナミックに俯瞰・滑空 |
+| 車載撮影 | `Car mount shot` | 車体に固定し疾走感や車内外の対比を捉える |
+| スライダー | `Subtle slider shot gliding horizontally` | 短い距離を精密かつ静かに横移動（人物・物撮りに） |
 
 カメラワークが指示と逆方向に動くことがある。その場合は表現を強化する：
 - 弱い: `Camera pans left`
 - 強い: `Camera performs a deliberate, smooth pan left across the scene, moving from right to left steadily`
+
+## 基本の映像演出・トランジション語彙表
+
+アクション・アニメ・ミュージックビデオ等で緩急や衝撃を強調したいときに使う：
+
+| 演出 | プロンプト表現 | 効果 |
+|---|---|---|
+| インパクトフレーム | `high-contrast impact frame flash` | 打撃や爆発の瞬間に高コントラストの閃光フレームを挿入して衝撃を誇張 |
+| スミアフレーム | `expressive smear frame motion` | 高速動作の残像を引き伸ばしてスピード感を演出 |
+| アフターイメージ | `trailing afterimages` | 高速移動する人物や武器の軌跡に複数の残像を重ねる |
+| 目元カットイン | `sharp eye cut-in close-up` | 決意・驚き・発動の瞬間に目元だけのアップを鋭く差し込む |
+| シルエット演出 | `dramatic backlit silhouette` | 強い逆光や単色背景で被写体を影だけで際立たせる |
+| 漫画風分割カット | `manga split, comic panels layout` | 画面を複数のコマに分割して同時進行や連続アクションを見せる |
+| ダイナミックズーム | `rapid dynamic zoom into the subject` | 感情の高まりや衝撃に合わせて一気に被写体へズームする |
+| ガラス破砕トランジション | `glass shatter transition` | 画面がガラスのように砕け散って次のシーンへ切り替わる |
+| フリーズフレーム | `sudden freeze frame` | 決めポーズや決定的な一瞬で動きをピタッと止める |
 
 ## ライティング・カラー語彙表
 

@@ -77,7 +77,7 @@
       "name": "composition-picker",
       "source": "./plugins/composition-picker",
       "category": "creative",
-      "description": "AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の構図を、Danbooruの構図・ポーズ・場面のタグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル"
+      "description": "AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の構図を、Danbooruタグや自然言語の構図・ポーズ・たくし上げポーズ・魅力アップポーズ・場面の候補からランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル"
     },
     {
       "name": "character-look-picker",
