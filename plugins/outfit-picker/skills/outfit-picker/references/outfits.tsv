@@ -77,6 +77,20 @@ bottom	layered skirt	重ねスカート	段で動きが出る
 bottom	denim shorts	デニムショーツ	夏の定番
 bottom	leggings	レギンス	動きやすい
 bottom	bubble skirt	バルーンスカート	すそを内側に折った丸い形
+bottom	flared skirt	フレアスカート	定番のシルエット。裾に向かって波打つように広がる（文章で: flared skirt）
+bottom	a-line skirt	Aラインスカート	定番のシルエット。腰から裾まで直線的に広がる（Danbooruのタグではない・文章で: A-line skirt）
+bottom	gathered skirt	ギャザースカート	定番のシルエット。ウエストに布を寄せて細いひだを作る（Danbooruのタグではない・文章で: gathered skirt）
+bottom	wrap skirt	ラップスカート	裾のデザイン。一枚の布を巻くように前で重ねる（文章で: wrap skirt）
+bottom	asymmetrical skirt	アシンメトリースカート	裾のデザイン。斜めの裾で左右の丈に差をつける
+bottom	mermaid skirt	マーメイドスカート	裾のデザイン。ひざのあたりから裾が大きく広がる
+bottom	side-draped skirt	片側ロングヘムスカート	裾のデザイン。片側だけに長い布を垂らす（Danbooruのタグではない・文章で: side-draped skirt。SDXL系は asymmetrical skirt 併用）
+bottom	high-low skirt	フィッシュテールスカート	裾のデザイン。前を短く、後ろを長くした裾
+bottom	handkerchief hem skirt	ハンカチーフスカート	裾のデザイン。布の角が何か所も下に垂れる（Danbooruのタグではない・文章で: handkerchief hem skirt）
+bottom	ruffled skirt	ラッフルスカート	素材と装飾。波打つフリルを何段も重ねる（文章で: ruffled skirt。SDXL系は tiered skirt, frilled skirt 併用）
+bottom	bow-detail skirt	リボンスカート	素材と装飾。大きなリボンが腰まわりの主役（Danbooruのタグではない・文章で: bow-detail skirt。SDXL系は skirt, waist bow 併用）
+bottom	tulle skirt	チュールスカート	素材と装飾。細かな網目の生地が透けて重なる（文章で: tulle skirt）
+bottom	corset skirt	コルセットスカート	素材と装飾。幅広のウエストを編み上げで飾る（Danbooruのタグではない・文章で: corset skirt。SDXL系は corset, skirt 併用）
+bottom	pajama shorts	パジャマショーツ	リラックス感のある部屋着のショートパンツ（文章で: pajama shorts。パーカーと合わせておうちコーデに）
 onepiece	dress	ワンピース	一枚で完成する女性らしさ
 onepiece	sundress	サマードレス	夏の爽やかさ
 onepiece	sweater dress	ニットワンピ	ふんわり冬らしい
@@ -113,6 +127,8 @@ outer	long coat	ロングコート	すその動きがきれい
 outer	down jacket	ダウン	冬の普段着
 outer	raincoat	レインコート	雨の場面に
 outer	jacket on shoulders	肩掛けジャケット	そでを通さず羽織る
+outer	duffel coat	ダッフルコート	トグルボタンが可愛い冬の定番コート（文章で: duffle coat。マフラーと好相性）
+outer	cape coat	ケープコート	ケープのように肩を覆う上品な冬コート（文章で: cape coat。首元リボンと好相性）
 legwear	pantyhose	タイツ/パンスト	大人の脚元
 legwear	black pantyhose	黒タイツ	定番の引き締め
 legwear	thighhighs	ニーハイ	絶対領域
@@ -192,3 +208,5 @@ color	fur trim	ファーの縁	冬・クリスマスに
 color	gold trim	金の縁	豪華
 color	denim	デニム生地	カジュアルな素材感
 color	leather	革	つやのある強めの素材
+color	cable knit	ケーブル編み	縄目模様のあたたかい冬ニット素材（文章で: cable knit。セーターやニットワンピに）
+color	fleece	フリース素材	もこもこ暖かい部屋着・冬服の起毛素材（Danbooruのタグではない・文章で: soft fleece）

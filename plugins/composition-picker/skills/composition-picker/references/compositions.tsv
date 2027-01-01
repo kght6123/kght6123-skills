@@ -11,6 +11,8 @@ shot	head out of frame	顔切れ	あえて顔を外して想像させる構図
 shot	feet out of frame	足先だけ画面の外	ほぼ全身を見せる自然な切り取り
 shot	cropped torso	胴で切り抜いた立ち絵	切れ目の下に余白が残る。ゲームの立ち絵風
 shot	cropped legs	脚で切り抜いた立ち絵	脚の途中で切れて下に余白が残る。白背景に
+shot	two shot	ツーショット	二人の人物を同じ画面に収める（文章で: two shot。SDXL系は 2girls や 1girl, 1boy 等で人数指定）
+shot	extreme close-up	エクストリームクローズアップ	目・口・手元など一部分を極端に大きく映す（文章で: extreme close-up。SDXL系は close-up, eyes focus 等と併用）
 angle	from above	俯瞰	上から見下ろす。かわいさ・小ささが出る
 angle	from below	あおり	下から見上げる。迫力・存在感
 angle	from side	真横	横顔のシルエットがきれいに出る
@@ -25,6 +27,12 @@ angle	upside-down	さかさま	人物が逆さに写る意外性
 angle	mirror	鏡ごし	鏡のある場面で2つの表情を見せる
 angle	pov hands	自分の手が見える	見ている人の手が画面に入る一人称
 angle	isometric	斜め上の図面風	遠近のない見下ろし。部屋や小物に
+angle	front three-quarter view	斜め前	正面と真横の中間。立体感が出て自然な定番アングル（Danbooruのタグではない・文章で: front three-quarter view）
+angle	rear three-quarter view	斜め後ろ	後ろ斜めからの視点。背中と横顔を同時に見せる（Danbooruのタグではない・文章で: rear three-quarter view。SDXL系は from behind, looking back 併用）
+angle	over-the-shoulder shot	肩越し	肩の向こうから覗く視点。会話や振り返りの距離感が出る（Danbooruのタグではない・文章で: over-the-shoulder shot）
+angle	overhead shot	真俯瞰	真上から見下ろす視点。床や周囲の配置ごと切り取る（Danbooruのタグではない・文章で: overhead shot。SDXL系は from above 併用）
+angle	ground-level shot	地面スレスレ	地面すれすれの超ローアングル。足元や広がりを強調（Danbooruのタグではない・文章で: ground-level shot。SDXL系は from below 併用）
+angle	worm's-eye view	ワームアイビュー	地面すれすれ超低位置から見上げる強い迫力と誇張（Danbooruのタグではない・文章で: worm's-eye view。SDXL系は from below, perspective 併用）
 pose	standing	立ち	基本の立ち姿
 pose	sitting	座り	落ち着いた日常感
 pose	squatting	しゃがみ	小さくまとまるかわいいポーズ
@@ -53,6 +61,62 @@ pose	against wall	壁にもたれる	こなれた立ち姿
 pose	dancing	踊る	すそと髪が動く
 pose	sleeping	眠る	静かで無防備な場面
 pose	floating	浮く	水中・魔法・夢
+pose	twirling	ターン	くるりと回る動き。スカートや髪が大きく広がる（文章で: twirling。SDXL系は spinning, dancing 併用）
+pose	yokozuwari	横座り	両脚を片側に流して床に座る。おしとやかな印象（文章で: side sitting）
+pose	curtsy	カーテシー	スカートをつまんで片脚を引くお辞儀。優雅・お嬢様風
+pose	hugging own legs	体育座り	両ひざを抱えて座る。いじらしさ・切なさ
+pose	one leg raised behind	片足上げ	片脚を後ろに跳ね上げる軽やかなポーズ（Danbooruのタグではない・文章で: one leg raised behind。SDXL系は standing on one leg, leg up 併用）
+pose	indian style	あぐら	両脚を組んで床に座る。ラフでくつろいだ姿（文章で: sitting cross-legged）
+pose	elbow on raised knee	片膝に肘を置く	立てた片ひざにひじを預ける。こなれた座り姿（Danbooruのタグではない・文章で: elbow on raised knee。SDXL系は sitting, knee up 併用）
+pose	on stomach	うつ伏せ	おなかを下にして寝そべる。くつろいだ日常感（文章で: lying face down）
+pose	chin in hands feet up	うつ伏せで頬杖	うつ伏せで両手に頬をのせ、足先を上げる甘えポーズ（Danbooruのタグではない・文章で: lying face down, chin in hands, feet up。SDXL系は on stomach, head rest, feet up 併用）
+pose	side stretch	体側伸ばし	片腕を頭上に伸ばしてわき腹を伸ばすストレッチ（Danbooruのタグではない・文章で: side stretch。SDXL系は stretching, arm up 併用）
+pose	chest opener	胸を開く	両腕を後ろに引いて胸を大きく開くポーズ（Danbooruのタグではない・文章で: chest opener stretch。SDXL系は stretching, arched back 併用）
+pose	cross-body stretch	肩伸ばし	片腕を胸の前で横に引き寄せて肩を伸ばす（Danbooruのタグではない・文章で: cross-body shoulder stretch）
+pose	lunge stretch	ランジ	片脚を大きく前に踏み出して腰を落とすストレッチ（Danbooruのタグではない・文章で: lunge stretch。SDXL系は kneeling, stretching 併用）
+pose	kneeling stretch	正座で伸び	正座のまま両手を伸ばして背筋を伸ばす（Danbooruのタグではない・文章で: kneeling stretch。SDXL系は seiza, stretching 併用）
+pose	wake-up stretch	あぐらで伸び	あぐらをかいて目覚めのように両腕を伸ばす（Danbooruのタグではない・文章で: wake-up stretch sitting cross-legged。SDXL系は indian style, stretching, arms up 併用）
+pose	seated twist	座ってひねる	座った姿勢で上半身を後ろへひねる（Danbooruのタグではない・文章で: seated twist。SDXL系は sitting, twisted torso 併用）
+pose	seated side bend	横座りで側屈	横座りのまま片手をついて上体を横に倒す（Danbooruのタグではない・文章で: seated side bend。SDXL系は yokozuwari, stretching 併用）
+pose	wrists crossed overhead	頭上で手首を交差	両腕を上げて頭の上で手首を軽く交差させる（Danbooruのタグではない・文章で: wrists crossed overhead。SDXL系は arms up 併用）
+pose	cross-legged side bend	あぐらで横伸び	あぐらのまま片腕を上げて体を横に傾ける（Danbooruのタグではない・文章で: cross-legged side bend。SDXL系は indian style, stretching 併用）
+pose	leaning back one knee up	片膝を立てて反る	片ひざを立てて座り、後ろに手をついて上体を反らす（Danbooruのタグではない・文章で: leaning back, one knee up。SDXL系は sitting, knee up, leaning back 併用）
+pose	hand on raised knee	片膝に手を置く	立てた片ひざの上に手を軽く添えて座る（Danbooruのタグではない・文章で: hand on raised knee。SDXL系は sitting, knee up 併用）
+pose	one leg extended	片脚を伸ばす	片方の脚をすっと前に伸ばして座る（Danbooruのタグではない・文章で: sitting with one leg extended。SDXL系は sitting, outstretched leg 併用）
+pose	seated backbend	座って背を反らす	座ったまま胸を突き出して背中をゆるく反らす（Danbooruのタグではない・文章で: seated backbend。SDXL系は sitting, arched back 併用）
+pose	sitting on bench	ベンチで足組み	木漏れ日と足組みで大人かわいい（併用: bench, crossed legs。文章で: sitting on a park bench, crossed legs）
+pose	elbow on table	カフェの肘つき座り	肘杖で目線を引き寄せる定番（文章で: elbow on table, chin on hand。SDXL系は sitting, table, head rest 併用）
+pose	straddling chair backwards	椅子に後ろ向き座り	背もたれに腕を乗せるとあざとい（Danbooruのタグではない・文章で: straddling chair backwards。SDXL系は sitting backwards, chair 併用）
+pose	sitting on stairs	階段にちょこんと座り	膝をそろえると小動物っぽさUP（併用: knees together）
+pose	sitting on windowsill	窓辺の腰掛け	朝の光で透明感のある一枚に（併用: window, hugging own leg。文章で: sitting on windowsill, hugging one knee）
+hem_lift	S-curve in profile	横向きのS字	横を向いて胸を開き、片手でシャツの裾を前に引く（Danbooruのタグではない・文章で: S-curve in profile, opening her chest and pulling the hem of her shirt forward with one hand。SDXL系は shirt lift, profile 併用）
+hem_lift	asymmetrical lift	片側だけ高く	背中を向けて裾の両端を持ち、片方だけ腰の高さまで上げる（Danbooruのタグではない・文章で: from behind, holding both edges of the hem and lifting one side higher to waist level。SDXL系は from behind, skirt lift 併用）
+hem_lift	seated side lift	横座りのたくし上げ	片手を後ろについて体を支え、反対の手で裾をふわりと上げる（Danbooruのタグではない・文章で: side sitting, leaning on one hand behind her while gently lifting the hem with the other hand。SDXL系は yokozuwari, skirt lift 併用）
+hem_lift	hand to chin lift	あごに手を添えて	指先をあごに添えながら、反対の手で裾を肩のほうへ引く（Danbooruのタグではない・文章で: fingertips resting lightly on her chin while pulling the hem up toward her shoulder with the other hand。SDXL系は hand to own chin, shirt lift 併用）
+hem_lift	diagonal skirt lift	斜めに引き上げ	裾を片側の腰に向かって引き、斜めに流れるひだをつくる（Danbooruのタグではない・文章で: pulling the skirt hem diagonally toward one hip, creating flowing diagonal folds。SDXL系は skirt lift 併用）
+hem_lift	kneeling hem lift	正座で裾を水平に	正座して両ひじを軽く開き、左右の裾を同じ高さにそろえる（Danbooruのタグではない・文章で: sitting on her heels with elbows slightly open, holding both sides of the hem evenly at the same height。SDXL系は seiza, skirt lift 併用）
+hem_lift	one-arm stretch lift	片腕を伸ばして	片腕を頭の上に伸ばし、反対の手で脇の裾を引き上げる（Danbooruのタグではない・文章で: stretching one arm overhead while lifting the side hem with the other hand。SDXL系は arm up, shirt lift 併用）
+hem_lift	gathered back hem	背中で裾を寄せる	両手を腰の後ろに回し、シャツの裾を中央に寄せる（Danbooruのタグではない・文章で: reaching both hands behind her lower back to gather the shirt hem toward the center。SDXL系は from behind, hands behind back, shirt lift 併用）
+hem_lift	one knee up lift	片膝立てのたくし上げ	立てた膝に片腕を預け、空いた手で裾を横に引く（Danbooruのタグではない・文章で: sitting with one knee raised, resting one arm on the knee while pulling the hem to the side with the other hand。SDXL系は knee up, skirt lift 併用）
+hem_lift	crossed arms lift	腕をクロスしてたくし上げ	両腕をおなかの前で交差させ、左右の手で反対側の裾を引く（Danbooruのタグではない・文章で: arms crossed in front of her stomach, each hand pulling the opposite side of the hem。SDXL系は shirt lift 併用）
+hem_lift	fan-shaped lift	扇形に広げて	両手で裾を左右に広げ、中央のひだはゆるく垂らす（Danbooruのタグではない・文章で: spreading the hem out to both sides like a fan with both hands while the center folds drape loosely。SDXL系は skirt hold, skirt lift 併用）
+hem_lift	ribbon touch lift	リボンに手を添えて	片手で髪のリボンに触れ、反対の手で前裾を引き上げる（Danbooruのタグではない・文章で: lightly touching her hair ribbon with one hand while lifting the front hem with the other hand。SDXL系は hair ribbon, skirt lift 併用）
+charm_pose	gentle s-curve stance	ゆるSラインで立つ	腰にやさしく重心をのせて、自然なSラインを作ると、女性らしくやわらかな印象に（Danbooruのタグではない・文章で: standing with weight gently shifted onto one hip in a soft natural S-curve。SDXL系は contrapposto, standing 併用）
+charm_pose	looking back with gentle smile	振り返り微笑み	少し歩いた後に肩越しで振り返ってやさしく微笑む。ドキッとする色っぽさが生まれる定番（Danbooruのタグではない・文章で: pausing mid-stride and looking back over her shoulder with a gentle smile。SDXL系は looking back, smile, walking 併用）
+charm_pose	hand gently on cheek	頬に手を添える	手のひらや指先をそっと頬に添えて。やさしく上品な甘さで、女性らしい可愛さが引き立つ（Danbooruのタグではない・文章で: softly resting her palm or fingertips against her cheek。SDXL系は hand on own cheek 併用）
+charm_pose	tucking hair behind ear	髪をなでる	髪を耳にかけたり、毛先をそっとつまんだりする仕草で、しなやかな女性らしさを演出（Danbooruのタグではない・文章で: gently tucking her hair behind her ear or delicately pinching the hair tips。SDXL系は hair behind ear, adjusting hair 併用）
+charm_pose	finger lightly on lips	唇に指を添える	口元にそっと指を添えて、少しだけ考えるような表情に。上品で色っぽい印象（Danbooruのタグではない・文章で: placing a finger lightly against her lips with a thoughtful, alluring look。SDXL系は finger to mouth 併用）
+charm_pose	slight forward lean	上半身をやや前に	少し上半身を前に傾けて、興味を示すように見つめると、親しみやすく女性らしいやわらかさが出る（Danbooruのタグではない・文章で: leaning her upper body slightly forward while gazing warmly with interest。SDXL系は leaning forward, looking at viewer 併用）
+charm_pose	one hand on waist twist	腰に手を当てる(片手)	片手を腰に添えて軽く体をひねると、くびれがきれいに見え、大人っぽく女性らしい印象に（Danbooruのタグではない・文章で: resting one hand on her waist with a slight torso twist to accentuate her silhouette。SDXL系は hand on own hip, twisted torso 併用）
+charm_pose	hands clasped behind back	両手を後ろで組む	両手を背中で軽く組み、胸を開いてすっと立つ。無防備でやわらかく、可憐な印象に（Danbooruのタグではない・文章で: standing gracefully with both hands lightly clasped behind her back and chest open。SDXL系は arms behind back, standing 併用）
+charm_pose	sitting sideways on chair	横向きに座る	椅子に横向きで腰かけ、膝をそろえて斜めに。上品で大人可愛い雰囲気に（Danbooruのタグではない・文章で: sitting sideways on a chair with knees neatly together angled diagonally。SDXL系は sitting, chair, knees together 併用）
+charm_pose	sitting with legs gracefully crossed	脚をクロスして座る	椅子に座り、脚をきれいにクロス。落ち着いた大人の女性らしさと上品な色気が出る（Danbooruのタグではない・文章で: sitting gracefully on a chair with her legs neatly crossed。SDXL系は sitting, chair, crossed legs 併用）
+charm_pose	knees together diagonal sit	両膝をそろえて斜めに座る	膝をそろえて斜めに流し、手を膝の上でやさしく重ねる。しとやかでフェミニンな印象に（Danbooruのタグではない・文章で: sitting with both knees together angled to the side, hands resting gently overlapped on her lap。SDXL系は sitting, knees together, hands on lap 併用）
+charm_pose	hand on side of neck	首すじに手を添える	首すじの横にそっと手を添えて、少し首を傾ける。やわらかく女性らしい色気が感じられる仕草（Danbooruのタグではない・文章で: softly resting a hand against the side of her neck with a gentle head tilt。SDXL系は hand on own neck, head tilt 併用）
+charm_pose	standing with feet together	つま先をそろえて立つ	両足のつま先を軽くそろえて立つ。すらっと細見えし、可憐で女性らしいシルエットに（Danbooruのタグではない・文章で: standing neatly with both toes lightly together for a slender, graceful silhouette。SDXL系は standing, feet together 併用）
+charm_pose	gentle arms-up stretch	伸びのストレッチ	両手を上に伸ばし、軽く体を伸ばす。リラックスした無邪気さと、しなやかな女性らしさが同時に伝わる（Danbooruのタグではない・文章で: stretching both arms lightly upward in a relaxed, graceful stretch。SDXL系は stretching, arms up 併用）
+charm_pose	hands stacked under chin	あごの上で手を重ねる	あごの下で両手をやさしく重ねて、少しうつむき気味に。上目づかいがかわいらしく、守りたくなる印象に（Danbooruのタグではない・文章で: resting her chin gently on both overlapped hands while looking slightly upward。SDXL系は head rest, upturned eyes 併用）
+charm_pose	hugging book looking up	本を抱えて見上げる	本やノートを胸に軽く抱えて、少し見上げる。知的で清楚、それでいてほんのり甘い可愛さがある（Danbooruのタグではない・文章で: holding a book or notebook lightly against her chest while looking slightly upward。SDXL系は holding book, looking up 併用）
 direction	looking at viewer	カメラ目線	こちらを見る。親密さ
 direction	averting eyes	目をそらす	照れ・気まずさ・物憂げ
 direction	looking back	振り返り	振り向きざまの一瞬
@@ -89,6 +153,16 @@ layout	floral background	花の背景	華やか
 layout	gradient background	グラデ背景	色の移り変わりだけの背景
 layout	two-tone background	2色背景	デザイン的ですっきり
 layout	simple background	シンプル背景	人物を見せる
+layout	triangular composition	三角構図	人物や小物を三角形バランスに配置し安定感とまとまりを出す（Danbooruのタグではない・文章で: triangular composition）
+layout	s-curve composition	S字構図	S字ラインで視線誘導し、やわらかさ・リズム・流れを生む（Danbooruのタグではない・文章で: s-curve composition）
+layout	golden spiral composition	黄金螺旋構図	黄金比の螺旋で視線を誘導し自然な美しさと印象を作る（Danbooruのタグではない・文章で: golden spiral composition）
+layout	layered composition	レイヤー構図	前景・中景・遠景を重ねて奥行きと立体感を生む（Danbooruのタグではない・文章で: layered composition with foreground, midground, and background）
+layout	looking room	ルッキングルーム	視線の先に余白をとり「見つめる先」を感じさせる（Danbooruのタグではない・文章で: generous looking room in the direction of her gaze）
+layout	lead room	リードルーム	移動方向（進行方向）に余白をとり動きの勢い・次展開を感じさせる（Danbooruのタグではない・文章で: lead room ahead of the moving subject）
+layout	head room	ヘッドルーム	頭の上に適度な余白をとり圧迫感をなくす（Danbooruのタグではない・文章で: balanced head room above the subject）
+layout	one-point perspective	一点透視	1つの消失点へ収束させ、廊下・道路などの奥行きを強調（Danbooruのタグではない・文章で: one-point perspective。SDXL系は perspective, vanishing point 併用）
+layout	two-point perspective	二点透視	2つの消失点で建物の角や街並みの立体感を引き出す（Danbooruのタグではない・文章で: two-point perspective。SDXL系は perspective 併用）
+layout	three-point perspective	三点透視	3つの消失点で見上げ・見下ろしのダイナミックな遠近感を作る（Danbooruのタグではない・文章で: three-point perspective。SDXL系は perspective, foreshortening 併用）
 effect	depth of field	被写界深度	背景をぼかして主役を立たせる
 effect	bokeh	玉ボケ	丸い光のボケでロマンチック
 effect	motion blur	モーションブラー	動きのブレでスピード感
@@ -130,6 +204,16 @@ hand	holding umbrella	傘を持つ	雨・情緒
 hand	holding bouquet	花束を持つ	お祝い・告白
 hand	holding gift	プレゼントを持つ	誕生日・クリスマス
 hand	selfie	自撮り	SNSらしい近さ
+hand	shushing	唇に指を当てる「しーっ」	指一本でヒミツの空気が生まれる（併用: finger to mouth）
+hand	covering mouth	両手で口元隠し	両手で口元を隠すと照れ顔が際立つ（併用: blushing。文章で: hands over mouth）
+hand	hands on own cheeks	両手で頬包み	顔まわりに両手を添えて愛され感（併用: head tilt）
+hand	tying hair	ポニーテールを結ぶ	腕を上げて髪を結ぶ仕草がヒロイン感（併用: arms up）
+hand	hand to own chin	あごに指を添える	首をかしげると考え中が可愛い（併用: head tilt。文章で: finger on chin）
+hand	adjusting eyewear	眼鏡をそっと直す	つまむ指先がさりげないしぐさ（文章で: hand on frame）
+hand	holding mug with both hands	両手でマグカップ包み	湯気を添えるとほっこり度UP（文章で: holding mug with both hands, steam。SDXL系は holding cup, steam 併用）
+hand	holding own sleeve	袖口をきゅっと掴む	指先のもじもじが照れを語る（文章で: holding own sleeve, fidgeting hands。SDXL系は sleeves past wrists, fidgeting 併用）
+hand	twirling hair	髪を指にくるくる	毛先いじりで無防備なあざとさ（併用: playing with hair）
+hand	finger to cheek	ほっぺをツン	ほっぺに指を添えてあざと可愛い（文章で: poking cheek）
 scene	beach	砂浜	夏の開放感
 scene	cityscape	街並み	ビルの並ぶ景色
 scene	cafe	カフェ	お茶とおしゃれな店内
@@ -156,3 +240,5 @@ scene	autumn leaves	紅葉	秋
 scene	christmas	クリスマス	ツリーと飾り
 scene	halloween	ハロウィン	かぼちゃと夜
 scene	valentine	バレンタイン	チョコとハート
+scene	classroom	放課後の教室	窓から午後の光が差す机と教室（併用: school desk, window, afternoon sunlight）
+scene	illumination	冬のイルミネーション	夜の街路樹や街並みを彩る光の玉ボケ（文章で: winter street, soft bokeh lights, snow。SDXL系は fairy lights, bokeh, night, snow 併用）

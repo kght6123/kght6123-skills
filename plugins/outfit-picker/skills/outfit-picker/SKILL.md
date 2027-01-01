@@ -1,6 +1,6 @@
 ---
 name: outfit-picker
-description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの服装を、Danbooruの衣装タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「服装を決めたい」「衣装を選びたい」「コーデを考えて」「服装ガチャ」「衣装ガチャ」「今回の服どうしよう」「outfit picker」などと言ったら必ず使う。テーマ衣装・トップス・ボトムス・靴・小物・色柄で迷っているときにも積極的に使う。外見は character-look-picker、画風は art-style-picker、構図は composition-picker の担当。
+description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの服装を、Danbooruの衣装タグや自然言語の衣装候補からランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「服装を決めたい」「衣装を選びたい」「コーデを考えて」「服装ガチャ」「衣装ガチャ」「今回の服どうしよう」「スカートの種類から選びたい」「スカートを提案して」「outfit picker」などと言ったら必ず使う。テーマ衣装・トップス・ボトムス（スカート各種含む）・靴・小物・色柄で迷っているときにも積極的に使う。外見は character-look-picker、画風は art-style-picker、構図は composition-picker の担当。
 ---
 
 # 服装ピッカー
@@ -23,7 +23,7 @@ description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / M
    - ただし `casual`・`streetwear`・`formal clothes`・`sportswear`・`winter clothes`・`goth fashion`・`cyberpunk`・`fantasy`・`cowboy western`・`apron`・`hakama` は、雰囲気や一部の服しか決まらないので飛ばさず 2 へ。
    - スキップしたら普段着コーデとして 2 へ。
 2. `top` トップス
-3. `bottom` ボトムス — ここで「ワンピースにしたい」と言われたら `onepiece` から引く（top と bottom は採用しない）
+3. `bottom` ボトムス — ここで「ワンピースにしたい」と言われたら `onepiece` から引く（top と bottom は採用しない）。最初から「スカートから選びたい」と指定された場合は、`bottom` のうちスカート系の候補に絞って提示する
 4. `outer` アウター
 5. `legwear` 脚元
 6. `shoes` 靴
@@ -58,4 +58,5 @@ AskUserQuestion が無い環境では、番号付きリスト（1〜4＋「s:ス
 
 ## メモ
 
+- 説明に「文章で」や「Danbooruのタグではない」とある候補は、タグとしての学習が見込めない。文章を読めるモデル（Anima・MOSS-Image・MiniMax-H3-Image）では文章に入れ、SDXL系では効かないことがあると一言添え、併記している SDXL 系タグがあれば言い換える。
 - 候補を増やしたいときは `references/outfits.tsv` に行を追加（列: category, tag, ja_name, description）。

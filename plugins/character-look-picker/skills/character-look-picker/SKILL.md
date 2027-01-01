@@ -1,6 +1,6 @@
 ---
 name: character-look-picker
-description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの外見（髪色・髪型・目・表情・体型・肌・アクセント）を、Danbooruタグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「キャラの見た目を決めたい」「好みの女の子の特徴を選びたい」「外見ガチャ」「髪型や体型を提案して」「キャラデザを決めたい」「character picker」などと言ったら必ず使う。新キャラや今回の女性キャラの容姿で迷っているときにも積極的に使う。画風は art-style-picker、構図は composition-picker の担当。
+description: AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの外見（髪色・髪型・目・表情・体型・肌・アクセント）を、Danbooruタグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル。ユーザーが「キャラの見た目を決めたい」「好みの女の子の特徴を選びたい」「外見ガチャ」「表情を決めたい」「表情ガチャ」「髪型や体型を提案して」「キャラデザを決めたい」「character picker」などと言ったら必ず使う。新キャラや今回の女性キャラの容姿・表情で迷っているときにも積極的に使う。画風は art-style-picker、構図は composition-picker の担当。
 ---
 
 # キャラ外見ピッカー

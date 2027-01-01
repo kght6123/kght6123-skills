@@ -17,13 +17,12 @@ Claude Code / Copilot CLI / Codex CLI / OpenCode に対応した Agent Skills �
 | [ai-dev-orchestration](./plugins/ai-dev-orchestration/) | 複数プロジェクトのAI開発を、人間の処理量を上限にして回すオーケストレーションのスキル群（orch-core / orch-run / orch-issue-memo / orch-implement / orch-review-triage / orch-memo-check） |
 | [explainer-report](./plugins/explainer-report/) | AIが作った成果を、文章・Mermaid図・解説動画（標準かロング版）・字幕付きの画面録画（どちらも任意でずんだもんのナレーション）・スクショ（HTML/CSS の成果物なら試せる QR とリンク）で、人間が短時間で理解できる解説レポートにするスキル。出力先は gh（GitHub の Issue/PR）と Markdown。動画は任意で YouTube にアップロードし、タイトルや概要はAIが作る |
 | [art-style-picker](./plugins/art-style-picker/) | AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の画風を、Danbooruの画風タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル |
-| [composition-picker](./plugins/composition-picker/) | AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の構図を、Danbooruの構図・ポーズ・場面のタグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル |
+| [composition-picker](./plugins/composition-picker/) | AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）の構図を、Danbooruタグや自然言語の構図・ポーズ・たくし上げポーズ・魅力アップポーズ・場面の候補からランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル |
 | [character-look-picker](./plugins/character-look-picker/) | AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの外見（髪色・髪型・目・表情・体型・肌・アクセント）を、Danbooruタグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル |
 | [outfit-picker](./plugins/outfit-picker/) | AIイラスト（Anima / SDXL / Illustrious / NoobAI / waiANIMA / MOSS-Image / MiniMax-H3-Image）で描く女性キャラの服装を、Danbooruの衣装タグからランダム提案→選ぶかスキップを繰り返すだけで決められる対話型スキル |
 | [manga-planner](./plugins/manga-planner/) | 漫画に詳しくない人でも、選択肢を選んでいくだけで日本式の4コマ・8コマ・1ページ・2ページ漫画（起承転結・コマ割り・ショット・台詞・吹き出し）を設計できる対話型スキル。設計書（spec.json）とネーム画像（SVG）を作り、MOSS-Image 用の Layout 下書き（moss-image-prompt-craft に渡す）か MiniMax-H3-Image 用の英文プロンプトに変換する |
 | [syntax-comments](./plugins/syntax-comments/) | PRで足した・変えたコードに1行ずつ構文の意味をコメントで書き、読む順番とよく出る記号の表をまとめた読み方ガイドを付けるスキル。学習中の言語のコードを、PRを読みながら覚えられるようにする。コメントだけの変更かを確かめるスクリプトつき |
 | [pr-ui-review](./plugins/pr-ui-review/) | PRのStorybookの見た目の差分を、GitHubのPull request artifactsに載せ、Chromaticのように画面ごとにチェックを付けて承認できるようにするスキル。撮影・比較・チェックリストのスクリプトとワークフローのひな形つき |
-| [illust-prompt-reference](./plugins/illust-prompt-reference/) | イラスト・プロンプト リファレンス図鑑（アングル・ポーズ・たくし上げポーズ・表情・スカート・魅力アップポーズの全117項目）を検索・一覧・ランダム提案し、自然言語モデルやSDXL/Anima向けプロンプトに変換するスキル。検索・抽出スクリプトつき |
 
 ## インストール方法
 

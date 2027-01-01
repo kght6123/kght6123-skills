@@ -100,6 +100,21 @@ face	serious	真剣	凛とした表情
 face	tears	涙	物語のある表情
 face	fang	八重歯	元気・小悪魔
 face	nose blush	鼻まで赤い	寒さ・照れ・ほろ酔い
+face	shy smile	照れ笑い	少し照れながら微笑む（文章で: shy smile。SDXL系は blush, embarrassed, smile 併用）
+face	happy tears	うれし泣き	うれしくて涙を浮かべる笑顔（文章で: tears of joy。SDXL系は tears, smile 併用）
+face	puffed cheeks	ぷく顔	頬をぷくっと膨らませた可愛らしい表情（文章で: puffed cheeks。SDXL系は pout 併用）
+face	glaring	にらみ顔	鋭くにらみつける強い目つき（文章で: angry glare。SDXL系は angry 併用）
+face	shouting	怒りの叫び	感情を爆発させて叫ぶ表情（文章で: furious shout。SDXL系は angry, open mouth 併用）
+face	grimace	悔しそうな顔	歯を食いしばったり眉をひそめた悔しい表情（文章で: frustrated grimace。SDXL系は clenched teeth, furrowed brow 併用）
+face	sad	しょんぼり	元気がなくしょんぼりとした表情（文章で: downcast look）
+face	teary-eyed	泣きべそ	今にも泣き出しそうな潤んだ目と口元（文章で: teary pout。SDXL系は tears, pout 併用）
+face	crying	大泣き	涙をあふれさせて激しく泣く表情（文章で: sobbing。SDXL系は streaming tears, open mouth 併用）
+face	nervous smile	困り笑い	困ったように引きつりつつ微笑む表情（文章で: uneasy smile。SDXL系は sweatdrop, smile 併用）
+face	scared	おびえ顔	恐怖や不安でおびえた表情（文章で: frightened look）
+face	confused	きょとん	状況が飲み込めずきょとんとした表情（文章で: puzzled look）
+face	sparkling eyes	目がキラキラ	期待やときめきで目を輝かせる表情（文章で: starry eyes）
+face	yawning	あくび	眠そうに口を大きく開けてあくびする表情（文章で: yawn）
+face	tehepero	てへぺろ	片目をつぶって舌を出すお茶目な照れ隠し（文章で: playful tongue-out smile。SDXL系は one eye closed, tongue out, smile 併用）
 body	curvy	グラマー	メリハリのある体型
 body	tall female	高身長	モデル体型・かっこよさ
 body	medium breasts	バスト普通	バランスのよい体型
