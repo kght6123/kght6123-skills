@@ -13,6 +13,8 @@ shot	cropped torso	胴で切り抜いた立ち絵	切れ目の下に余白が残
 shot	cropped legs	脚で切り抜いた立ち絵	脚の途中で切れて下に余白が残る。白背景に
 shot	two shot	ツーショット	二人の人物を同じ画面に収める（文章で: two shot。SDXL系は 2girls や 1girl, 1boy 等で人数指定）
 shot	extreme close-up	エクストリームクローズアップ	目・口・手元など一部分を極端に大きく映す（文章で: extreme close-up。SDXL系は close-up, eyes focus 等と併用）
+shot	close to viewer	画面いっぱいのぞき込み	レンズに顔を近づけて画面いっぱいにのぞき込む（文章で: leaning forward close to camera。SDXL系は leaning forward, close-up, looking at viewer 併用）
+shot	face focus	瞳が主役の顔アップ	顔いっぱいに寄せて瞳の輝きを主役にする（併用: close-up, sparkling eyes）
 angle	from above	俯瞰	上から見下ろす。かわいさ・小ささが出る
 angle	from below	あおり	下から見上げる。迫力・存在感
 angle	from side	真横	横顔のシルエットがきれいに出る
@@ -30,9 +32,10 @@ angle	isometric	斜め上の図面風	遠近のない見下ろし。部屋や小
 angle	front three-quarter view	斜め前	正面と真横の中間。立体感が出て自然な定番アングル（Danbooruのタグではない・文章で: front three-quarter view）
 angle	rear three-quarter view	斜め後ろ	後ろ斜めからの視点。背中と横顔を同時に見せる（Danbooruのタグではない・文章で: rear three-quarter view。SDXL系は from behind, looking back 併用）
 angle	over-the-shoulder shot	肩越し	肩の向こうから覗く視点。会話や振り返りの距離感が出る（Danbooruのタグではない・文章で: over-the-shoulder shot）
-angle	overhead shot	真俯瞰	真上から見下ろす視点。床や周囲の配置ごと切り取る（Danbooruのタグではない・文章で: overhead shot。SDXL系は from above 併用）
+angle	overhead shot	真俯瞰	真上から見下ろす鳥瞰視点。床や周囲の配置ごと切り取る（Danbooruのタグではない・文章で: overhead shot, top-down view。SDXL系は from above 併用）
 angle	ground-level shot	地面スレスレ	地面すれすれの超ローアングル。足元や広がりを強調（Danbooruのタグではない・文章で: ground-level shot。SDXL系は from below 併用）
 angle	worm's-eye view	ワームアイビュー	地面すれすれ超低位置から見上げる強い迫力と誇張（Danbooruのタグではない・文章で: worm's-eye view。SDXL系は from below, perspective 併用）
+angle	oblique angle	斜視点	斜め方向かつ角度をつけて空間の広がりと立体感を出す視点（Danbooruのタグではない・文章で: oblique angle）
 pose	standing	立ち	基本の立ち姿
 pose	sitting	座り	落ち着いた日常感
 pose	squatting	しゃがみ	小さくまとまるかわいいポーズ
@@ -89,6 +92,9 @@ pose	elbow on table	カフェの肘つき座り	肘杖で目線を引き寄せ�
 pose	straddling chair backwards	椅子に後ろ向き座り	背もたれに腕を乗せるとあざとい（Danbooruのタグではない・文章で: straddling chair backwards。SDXL系は sitting backwards, chair 併用）
 pose	sitting on stairs	階段にちょこんと座り	膝をそろえると小動物っぽさUP（併用: knees together）
 pose	sitting on windowsill	窓辺の腰掛け	朝の光で透明感のある一枚に（併用: window, hugging own leg。文章で: sitting on windowsill, hugging one knee）
+pose	against glass	窓ガラス越しの密着	ガラスに手を添えて近づくとドキッとする至近距離（併用: hand on glass, close-up）
+pose	peeking	扉のすき間からのぞき	ドアや物の隙間から顔を覗かせるドキッと構図（文章で: peeking through doorway。SDXL系は doorway, looking at viewer 併用）
+pose	lying on pillow	枕元の至近距離	枕に頭を預けた寝起き風の無防備な至近距離（併用: pillow, from above, close-up）
 hem_lift	S-curve in profile	横向きのS字	横を向いて胸を開き、片手でシャツの裾を前に引く（Danbooruのタグではない・文章で: S-curve in profile, opening her chest and pulling the hem of her shirt forward with one hand。SDXL系は shirt lift, profile 併用）
 hem_lift	asymmetrical lift	片側だけ高く	背中を向けて裾の両端を持ち、片方だけ腰の高さまで上げる（Danbooruのタグではない・文章で: from behind, holding both edges of the hem and lifting one side higher to waist level。SDXL系は from behind, skirt lift 併用）
 hem_lift	seated side lift	横座りのたくし上げ	片手を後ろについて体を支え、反対の手で裾をふわりと上げる（Danbooruのタグではない・文章で: side sitting, leaning on one hand behind her while gently lifting the hem with the other hand。SDXL系は yokozuwari, skirt lift 併用）
@@ -180,6 +186,12 @@ effect	wind	風	髪と服が動く
 effect	floating hair	なびく髪	髪がふわりと広がる
 effect	sparkle	キラキラ	十字の光で華やかに
 effect	vignetting	周辺減光	四すみが暗く、視線が中央に集まる
+effect	wide-angle lens	広角レンズ	広い画角と強い遠近感で空間の広がり・迫力を強調（Danbooruのタグではない・文章で: shot on a wide-angle lens。SDXL系は perspective, foreshortening 併用）
+effect	telephoto lens	望遠レンズ	背景を引き寄せる圧縮効果と大きなボケで被写体を際立たせる（Danbooruのタグではない・文章で: shot on a telephoto lens with background compression。SDXL系は depth of field, blurry background 併用）
+effect	macro photography	マクロ撮影	極近接で花・水滴・小物・まつ毛などの質感を精密に捉える（Danbooruのタグではない・文章で: macro photography。SDXL系は extreme close-up, depth of field 併用）
+effect	deep focus	ディープフォーカス	手前から背景の奥まで画面全体にピントを合わせ空間の情報をすべて見せる（Danbooruのタグではない・文章で: deep focus, sharp from foreground to background）
+effect	split diopter	スプリットディオプター	手前と奥の2か所に同時にピントを合わせる映画的な緊張感の演出（Danbooruのタグではない・文章で: split diopter shot keeping both foreground and distant background in sharp focus）
+effect	anamorphic lens	アナモルフィック表現	横長シネマの質感と水平に伸びるレンズフレア・楕円ボケ（Danbooruのタグではない・文章で: anamorphic lens with horizontal lens flare and oval bokeh。SDXL系は lens flare, letterboxed, bokeh 併用）
 hand	hand on own cheek	頬に手	頬に手を当てる。うっとり・困り顔
 hand	v	ピース	定番の明るいポーズ（peace sign も並べて書くと伝わりやすい）
 hand	hands on own hips	両手を腰に	自信・強気
