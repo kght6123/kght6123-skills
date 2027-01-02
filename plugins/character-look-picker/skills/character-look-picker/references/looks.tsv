@@ -54,6 +54,25 @@ hairstyle	sidelocks	横髪	耳の前に垂らす髪。顔まわりの決め手
 hairstyle	very short hair	ベリーショート	うなじが見える短さ。中性的
 hairstyle	wolf cut	ウルフカット	レイヤーの入った今どきの髪型
 hairstyle	drill hair	縦ロール	お嬢様らしい巻き髪
+hairstyle	two side up	ツーサイドアップ	両サイドの髪を上で結び、後ろ髪は下ろした華やかなアレンジ
+hairstyle	blunt bob	切りっぱなしボブ	毛先をまっすぐ切りそろえた今どきのボブ（Danbooruのタグではない・文章で: blunt bob。SDXL系は bob cut, straight hair 併用）
+hairstyle	inward curl bob	内巻きボブ	毛先が内側にくるんと丸まる上品なボブ（Danbooruのタグではない・文章で: inward curl bob。SDXL系は bob cut 併用）
+hairstyle	flipped bob	外ハネボブ	毛先を外側に跳ねさせた軽やかで活発なボブ（Danbooruのタグではない・文章で: flipped bob。SDXL系は bob cut, flipped hair 併用）
+hairstyle	wavy bob	ウェーブボブ	やわらかい波巻きでふんわり仕上げたボブ（Danbooruのタグではない・文章で: wavy bob。SDXL系は bob cut, wavy hair 併用）
+hairstyle	layered medium hair	くびれミディアム	首元にくびれを作るレイヤー入りの大人可愛いミディアム（Danbooruのタグではない・文章で: layered medium hair。SDXL系は medium hair, wolf cut 併用）
+hairstyle	short bob	ショートボブ	襟足すっきり・丸みのある可愛らしいショートボブ（Danbooruのタグではない・文章で: short bob。SDXL系は short hair, bob cut 併用）
+hairstyle	angled bob	前下がりショート	顔まわりに向かって長くなるシャープで大人っぽいショート（Danbooruのタグではない・文章で: angled bob。SDXL系は short hair, bob cut 併用）
+hairstyle	bowl cut	マッシュショート	丸いフォルムで柔らかさのあるマッシュショート（文章で: mushroom cut, mash short hair）
+hairstyle	pixie cut	ハンサムショート	襟足をすっきり締めたクールで洗練されたショート（文章で: boyish short hair, handsome short cut。SDXL系は short hair 併用）
+hairstyle	layered short hair	くびれショート	後頭部に丸み・襟足にくびれのある軽やかなショート（Danbooruのタグではない・文章で: layered short hair。SDXL系は short hair 併用）
+hairstyle	flipped short hair	外ハネショート	毛先を外に遊ばせた元気で抜け感のあるショート（Danbooruのタグではない・文章で: flipped short hair。SDXL系は short hair, flipped hair 併用）
+hairstyle	fluffy permed short hair	ふんわりパーマショート	やわらかなカールで空気感を出したフェミニンなショート（Danbooruのタグではない・文章で: fluffy permed short hair。SDXL系は short hair, curly hair, wavy hair 併用）
+hairstyle	wispy bangs	シースルーバング	おでこがうっすら透ける軽やかで今どきの前髪（文章で: see-through bangs）
+hairstyle	swept back bangs	かきあげ前髪	根元から立ち上げて流す大人っぽく華やかな前髪（Danbooruのタグではない・文章で: swept back bangs。SDXL系は swept bangs, forehead 併用）
+hairstyle	short bangs	オン眉	眉より上で切りそろえた個性的で愛らしい前髪
+hairstyle	long bangs	長め前髪	目元にかかる長さでアンニュイ・大人っぽい印象の前髪
+hairstyle	hair between eyes	中央のひと束（垂れ髪）	眉間にひと束だけ垂らすアニメ定番の顔まわりアクセント
+hairstyle	braided bangs	編み込み前髪	前髪を編み込んでまとめた華やかで清楚なアレンジ
 eyes	heart-shaped pupils	ハート目	甘さ全開の記号的表現
 eyes	red eyes	赤目	強い印象
 eyes	blue eyes	青目	爽やか・透明感

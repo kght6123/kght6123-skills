@@ -98,12 +98,36 @@ Wan2.2の動画/画像生成プロンプトを作成・修正するためのス�
 - `cinemagraphic HDR` — シネマグラフィックHDR
 - `desaturated` — 低彩度
 
-**レンズ・撮影スタイル:**
-- `anamorphic bokeh` — アナモルフィックボケ
-- `16mm grain` — 16mmフィルムグレイン
-- `shallow depth of field` — 浅い被写界深度
-- `lens flare` — レンズフレア
-- `wide-angle distortion` — 広角歪み
+**レンズ・ピント・撮影スタイル:**
+
+| 技法 | プロンプト表現 | 効果・用途 |
+|---|---|---|
+| 広角レンズ | `wide-angle lens, wide-angle distortion` | 広い画角と強い遠近感で空間の広がり・迫力を強調 |
+| 望遠レンズ | `telephoto lens, background compression` | 背景を引き寄せる圧縮効果と大きなボケで被写体を際立たせる |
+| 魚眼レンズ | `fisheye lens distortion` | 強い湾曲と超広角でポップ・奇抜・躍動的な画面を作る |
+| マクロ撮影 | `macro photography, extreme close-up detail` | 水滴・花・瞳・小物の質感を極近接で精密に捉える |
+| 浅い被写界深度 | `shallow depth of field` | 背景を柔らかくぼかして主役に視線を集中させる |
+| ディープフォーカス | `deep focus, sharp from foreground to background` | 手前から奥まで画面全体にピントを合わせ空間情報をすべて見せる |
+| ラックフォーカス | `smooth rack focus from foreground to background` | ショット内でピントを手前⇔奥へ移動させ視線と物語を誘導（動画向け） |
+| スプリットディオプター | `split diopter shot` | 手前と奥の2か所に同時にピントを合わせ映画的な緊張感を生む |
+| アナモルフィック | `anamorphic lens, anamorphic bokeh, horizontal lens flare` | 横長シネマの質感・楕円ボケ・水平に伸びるフレアを演出 |
+| フィルム質感・光 | `16mm grain`, `lens flare` | フィルムグレインや光の反射でシネマティックな質感を足す |
+
+### 空間・構図語彙（画面設計）
+
+シーンの余白や奥行き・遠近感を明確にしたいときに使う（動画・静止画 `frames=1` 共通）：
+
+| 構図 | プロンプト表現 | 効果 |
+|---|---|---|
+| ネガティブスペース | `generous negative space` | 主役の周囲に広い余白をとり孤独感・広がり・印象的空間を作る |
+| 前景フレーミング | `foreground framing through leaves/window` | 手前の花や枠で被写体を囲み奥行きと引き立て効果を生む |
+| レイヤー構図 | `layered composition with foreground, midground, and background` | 前景・中景・遠景を重ねて立体感と深みを出す |
+| ルッキングルーム | `looking room in the direction of gaze` | 視線の先に余白をとり「見つめる先」を感じさせる |
+| リードルーム | `lead room ahead of moving subject` | 移動方向に余白をとり動きの勢いと次の展開を感じさせる |
+| ヘッドルーム | `balanced head room above the subject` | 頭の上に適度な余白をとり圧迫感をなくす |
+| 一点透視 | `one-point perspective` | 1つの消失点へ収束させ廊下や道路の奥行きを強調 |
+| 二点透視 | `two-point perspective` | 2つの消失点で建物の角や街並みの立体感を引き出す |
+| 三点透視 | `three-point perspective` | 3つの消失点で見上げ・見下ろしのダイナミックな遠近感を作る |
 
 ## アニメ風プロンプトのコツ
 
